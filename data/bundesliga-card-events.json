@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:08:30.870Z",
+  "updatedAt": "2026-11-28T21:09:33.824Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12078,6 +12078,14 @@
         ],
         "subs": [
           {
+            "minute": "79′",
+            "in": "Tom Hobrecht",
+            "out": "Marcel Hartel",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "away"
+          },
+          {
             "minute": "70′",
             "in": "Mustapha Bundu",
             "out": "Lars Gindorf",
@@ -12118,7 +12126,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-11-28T21:08:30.866Z"
+        "checkedAt": "2026-11-28T21:09:33.822Z"
       }
     }
   },
