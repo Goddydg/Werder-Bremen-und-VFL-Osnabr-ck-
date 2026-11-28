@@ -17,14 +17,14 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 12,
-          "won": 11,
+          "playedGames": 13,
+          "won": 12,
           "draw": 1,
           "lost": 0,
-          "points": 34,
-          "goalsFor": 29,
+          "points": 37,
+          "goalsFor": 33,
           "goalsAgainst": 9,
-          "goalDifference": 20
+          "goalDifference": 24
         },
         {
           "position": 2,
@@ -89,14 +89,14 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "won": 6,
           "draw": 4,
-          "lost": 2,
+          "lost": 3,
           "points": 22,
           "goalsFor": 12,
-          "goalsAgainst": 9,
-          "goalDifference": 3
+          "goalsAgainst": 12,
+          "goalDifference": 0
         },
         {
           "position": 6,
@@ -161,17 +161,35 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "won": 3,
           "draw": 6,
-          "lost": 3,
+          "lost": 4,
           "points": 15,
-          "goalsFor": 15,
-          "goalsAgainst": 16,
-          "goalDifference": -1
+          "goalsFor": 16,
+          "goalsAgainst": 18,
+          "goalDifference": -2
         },
         {
           "position": 10,
+          "team": {
+            "id": 177,
+            "name": "Dynamo Dresden",
+            "shortName": "Dynamo Dresden",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 13,
+          "won": 4,
+          "draw": 3,
+          "lost": 6,
+          "points": 15,
+          "goalsFor": 19,
+          "goalsAgainst": 23,
+          "goalDifference": -4
+        },
+        {
+          "position": 11,
           "team": {
             "id": 55,
             "name": "Hannover 96",
@@ -189,7 +207,7 @@
           "goalDifference": -5
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
             "id": 74,
             "name": "Eintracht Braunschweig",
@@ -207,7 +225,7 @@
           "goalDifference": -1
         },
         {
-          "position": 12,
+          "position": 13,
           "team": {
             "id": 36,
             "name": "VfL Osnabrück",
@@ -223,24 +241,6 @@
           "goalsFor": 14,
           "goalsAgainst": 18,
           "goalDifference": -4
-        },
-        {
-          "position": 13,
-          "team": {
-            "id": 177,
-            "name": "Dynamo Dresden",
-            "shortName": "Dynamo Dresden",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 12,
-          "won": 3,
-          "draw": 3,
-          "lost": 6,
-          "points": 12,
-          "goalsFor": 17,
-          "goalsAgainst": 22,
-          "goalDifference": -5
         },
         {
           "position": 14,
@@ -263,24 +263,6 @@
         {
           "position": 15,
           "team": {
-            "id": 105,
-            "name": "Karlsruher SC",
-            "shortName": "Karlsruher SC",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 12,
-          "won": 3,
-          "draw": 3,
-          "lost": 6,
-          "points": 12,
-          "goalsFor": 15,
-          "goalsAgainst": 24,
-          "goalDifference": -9
-        },
-        {
-          "position": 16,
-          "team": {
             "id": 118,
             "name": "SV Darmstadt 98",
             "shortName": "SV Darmstadt 98",
@@ -297,7 +279,43 @@
           "goalDifference": -12
         },
         {
+          "position": 16,
+          "team": {
+            "id": 105,
+            "name": "Karlsruher SC",
+            "shortName": "Karlsruher SC",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 13,
+          "won": 3,
+          "draw": 3,
+          "lost": 7,
+          "points": 12,
+          "goalsFor": 15,
+          "goalsAgainst": 28,
+          "goalDifference": -13
+        },
+        {
           "position": 17,
+          "team": {
+            "id": 104,
+            "name": "Holstein Kiel",
+            "shortName": "Holstein Kiel",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 13,
+          "won": 2,
+          "draw": 5,
+          "lost": 6,
+          "points": 11,
+          "goalsFor": 14,
+          "goalsAgainst": 17,
+          "goalDifference": -3
+        },
+        {
+          "position": 18,
           "team": {
             "id": 93,
             "name": "Energie Cottbus",
@@ -312,24 +330,6 @@
           "points": 11,
           "goalsFor": 18,
           "goalsAgainst": 24,
-          "goalDifference": -6
-        },
-        {
-          "position": 18,
-          "team": {
-            "id": 104,
-            "name": "Holstein Kiel",
-            "shortName": "Holstein Kiel",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 12,
-          "won": 1,
-          "draw": 5,
-          "lost": 6,
-          "points": 8,
-          "goalsFor": 11,
-          "goalsAgainst": 17,
           "goalDifference": -6
         }
       ]
