@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:56:42.900Z",
+  "updatedAt": "2026-11-28T21:06:07.195Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5215,6 +5215,248 @@
         "cards": [],
         "finalAttempts": 3
       },
+      "83247": {
+        "matchId": "83247",
+        "home": "VfB Stuttgart",
+        "away": "Eintracht Frankfurt",
+        "round": 11,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/vfb-stuttgart-vs-eintracht-frankfurt/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-11-28T21:06:04.906Z",
+        "finalChecked": true
+      },
+      "83250": {
+        "matchId": "83250",
+        "home": "1. FSV Mainz 05",
+        "away": "1. FC Union Berlin",
+        "round": 11,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/1-fsv-mainz-05-vs-1-fc-union-berlin/liveticker/",
+        "cards": [
+          {
+            "minute": "65′",
+            "type": "yellow",
+            "player": "Frederik Rønnow",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45′",
+            "type": "yellow",
+            "player": "Ransford-Yeboah Königsdörffer",
+            "crestId": "000006",
+            "team": "1. FSV Mainz 05",
+            "teamSide": "home"
+          },
+          {
+            "minute": "39′",
+            "type": "yellow",
+            "player": "Anthony Caci",
+            "crestId": "000006",
+            "team": "1. FSV Mainz 05",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90+3′",
+            "in": "Marin Ljubičić",
+            "out": "Janik Haberer",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "away"
+          },
+          {
+            "minute": "83′",
+            "in": "Mekhi Gray",
+            "out": "Andrej Ilić",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "away"
+          },
+          {
+            "minute": "83′",
+            "in": "Tim Skarke",
+            "out": "Woo-yeong Jeong",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "away"
+          },
+          {
+            "minute": "79′",
+            "in": "Paul Nebel",
+            "out": "Silvan Widmer",
+            "crestId": "000006",
+            "team": "1. FSV Mainz 05",
+            "teamSide": "home"
+          },
+          {
+            "minute": "78′",
+            "in": "Jae-Sung Lee",
+            "out": "Ransford-Yeboah Königsdörffer",
+            "crestId": "000006",
+            "team": "1. FSV Mainz 05",
+            "teamSide": "home"
+          },
+          {
+            "minute": "76′",
+            "in": "Aljoscha Kemlein",
+            "out": "Kastriot Imeri",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Christopher Trimmel",
+            "out": "Oliver Burke",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "away"
+          },
+          {
+            "minute": "66′",
+            "in": "Benedict Hollerbach",
+            "out": "Sheraldo Becker",
+            "crestId": "000006",
+            "team": "1. FSV Mainz 05",
+            "teamSide": "home"
+          },
+          {
+            "minute": "66′",
+            "in": "Phillip Tietz",
+            "out": "Eric Martel",
+            "crestId": "000006",
+            "team": "1. FSV Mainz 05",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+2′",
+            "in": "Danny da Costa",
+            "out": "Kacper Potulski",
+            "crestId": "000006",
+            "team": "1. FSV Mainz 05",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-11-28T21:05:51.198Z",
+        "finalChecked": true
+      },
+      "83251": {
+        "matchId": "83251",
+        "home": "Hamburger SV",
+        "away": "FC Bayern München",
+        "round": 11,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/liveticker/",
+        "cards": [
+          {
+            "minute": "77′",
+            "type": "yellow",
+            "player": "Bakery Jatta",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "55′",
+            "type": "yellow",
+            "player": "Zakaria El Ouahdi",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45′",
+            "type": "yellow",
+            "player": "David Møller Wolfe",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "44′",
+            "type": "red",
+            "player": "Joshua Kimmich",
+            "crestId": "00000G",
+            "team": "FC Bayern München",
+            "teamSide": "away"
+          },
+          {
+            "minute": "",
+            "type": "red",
+            "player": "Überprüfung Grobe Unsportlichkeit"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "87′",
+            "in": "Nathaniel Brown",
+            "out": "Konrad Laimer",
+            "crestId": "00000G",
+            "team": "FC Bayern München",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Terem Moffi",
+            "out": "Patson Daka",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "in": "Bakery Jatta",
+            "out": "Zakaria El Ouahdi",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "in": "Fábio Vieira",
+            "out": "Louis Lemke",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "in": "Otto Stange",
+            "out": "Alexander Røssing-Lelesiit",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "52′",
+            "in": "Konrad Laimer",
+            "out": "Lennart Karl",
+            "crestId": "00000G",
+            "team": "FC Bayern München",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+2′",
+            "in": "Luis Díaz",
+            "out": "Bara Sapoko Ndiaye",
+            "crestId": "00000G",
+            "team": "FC Bayern München",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-11-28T21:05:52.136Z",
+        "finalChecked": true
+      },
+      "83252": {
+        "matchId": "83252",
+        "home": "1. FC Köln",
+        "away": "SV 07 Elversberg",
+        "round": 11,
+        "cards": [],
+        "finalAttempts": 1
+      },
       "83253": {
         "matchId": "83253",
         "home": "SV Werder Bremen",
@@ -5346,6 +5588,115 @@
           }
         ],
         "checkedAt": "2026-11-27T22:52:17.077Z",
+        "finalChecked": true
+      },
+      "83254": {
+        "matchId": "83254",
+        "home": "SC Paderborn 07",
+        "away": "FC Schalke 04",
+        "round": 11,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/sc-paderborn-07-vs-fc-schalke-04/liveticker/",
+        "cards": [
+          {
+            "minute": "85′",
+            "type": "yellow",
+            "player": "Mertcan Ayhan",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+4′",
+            "type": "yellow",
+            "player": "Loris Karius",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "81′",
+            "in": "Sven Michel",
+            "out": "Steffen Tigges",
+            "crestId": "00000L",
+            "team": "SC Paderborn 07",
+            "teamSide": "home"
+          },
+          {
+            "minute": "76′",
+            "in": "Jonah Sticker",
+            "out": "Raphael Obermair",
+            "crestId": "00000L",
+            "team": "SC Paderborn 07",
+            "teamSide": "home"
+          },
+          {
+            "minute": "76′",
+            "in": "Felix Götze",
+            "out": "Tom Baack",
+            "crestId": "00000L",
+            "team": "SC Paderborn 07",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "in": "Satoshi Tanaka",
+            "out": "Edin Džeko",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "75′",
+            "in": "Robin Gosens",
+            "out": "Vitalie Becker",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "in": "Moussa Sylla",
+            "out": "Junior Adamu",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "in": "Hee Chan Hwang",
+            "out": "Kenan Karaman",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "59′",
+            "in": "Gabriel Vidović",
+            "out": "Ruben Müller",
+            "crestId": "00000L",
+            "team": "SC Paderborn 07",
+            "teamSide": "home"
+          },
+          {
+            "minute": "59′",
+            "in": "Deniz Zeitler",
+            "out": "Stefano Marino",
+            "crestId": "00000L",
+            "team": "SC Paderborn 07",
+            "teamSide": "home"
+          },
+          {
+            "minute": "20′",
+            "in": "Mertcan Ayhan",
+            "out": "Junior Dina Ebimbe",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-11-28T21:06:03.986Z",
         "finalChecked": true
       }
     },
@@ -11700,6 +12051,74 @@
         ],
         "checkedAt": "2026-11-28T13:56:42.899Z",
         "finalChecked": true
+      },
+      "83722": {
+        "matchId": "83722",
+        "home": "VfL Osnabrück",
+        "away": "Hannover 96",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/13/vfl-osnabrueck-vs-hannover-96/liveticker/",
+        "cards": [
+          {
+            "minute": "51′",
+            "type": "yellow",
+            "player": "Waniss Taïbi",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "away"
+          },
+          {
+            "minute": "49′",
+            "type": "yellow",
+            "player": "Patrick Kammerbauer",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "70′",
+            "in": "Mustapha Bundu",
+            "out": "Lars Gindorf",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "away"
+          },
+          {
+            "minute": "70′",
+            "in": "Ime Okon",
+            "out": "Franz Roggow",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "away"
+          },
+          {
+            "minute": "67′",
+            "in": "Bernd Riesselmann",
+            "out": "Daniel Kofi Kyereh",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "home"
+          },
+          {
+            "minute": "61′",
+            "in": "Hayate Matsuda",
+            "out": "Waniss Taïbi",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "away"
+          },
+          {
+            "minute": "61′",
+            "in": "Kolja Oudenne",
+            "out": "Husseyn Chakroun",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-11-28T21:06:07.193Z"
       }
     }
   },
