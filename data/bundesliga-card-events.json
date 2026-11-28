@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:06:07.195Z",
+  "updatedAt": "2026-11-28T21:07:19.092Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5455,7 +5455,7 @@
         "away": "SV 07 Elversberg",
         "round": 11,
         "cards": [],
-        "finalAttempts": 1
+        "finalAttempts": 2
       },
       "83253": {
         "matchId": "83253",
@@ -12118,7 +12118,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-11-28T21:06:07.193Z"
+        "checkedAt": "2026-11-28T21:07:19.090Z"
       }
     }
   },
