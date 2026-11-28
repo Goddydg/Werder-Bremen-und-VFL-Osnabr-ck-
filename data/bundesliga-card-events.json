@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:09:33.824Z",
+  "updatedAt": "2026-11-28T21:13:42.128Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12078,6 +12078,22 @@
         ],
         "subs": [
           {
+            "minute": "84′",
+            "in": "Leonhard Münst",
+            "out": "Leon Flach",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "home"
+          },
+          {
+            "minute": "84′",
+            "in": "Luca Raimund",
+            "out": "Ismail Badjie",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "home"
+          },
+          {
             "minute": "79′",
             "in": "Tom Hobrecht",
             "out": "Marcel Hartel",
@@ -12126,7 +12142,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-11-28T21:09:33.822Z"
+        "checkedAt": "2026-11-28T21:13:42.126Z"
       }
     }
   },
