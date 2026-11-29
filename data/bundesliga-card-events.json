@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:20:12.644Z",
+  "updatedAt": "2026-11-29T19:53:07.969Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5257,6 +5257,14 @@
         ],
         "subs": [
           {
+            "minute": "61′",
+            "in": "Moussa Diaby",
+            "out": "Nathan Tella",
+            "crestId": "00000B",
+            "team": "Bayer 04 Leverkusen",
+            "teamSide": "away"
+          },
+          {
             "minute": "39′",
             "in": "Fabio Silva",
             "out": "Konstantinos Karetsas",
@@ -5265,7 +5273,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-11-29T19:20:12.490Z"
+        "checkedAt": "2026-11-29T19:53:07.820Z"
       },
       "83247": {
         "matchId": "83247",
