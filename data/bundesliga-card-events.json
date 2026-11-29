@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:40:53.360Z",
+  "updatedAt": "2026-11-29T18:42:04.985Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5221,9 +5221,18 @@
         "away": "Bayer 04 Leverkusen",
         "round": 11,
         "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/borussia-dortmund-vs-bayer-04-leverkusen/liveticker/",
-        "cards": [],
+        "cards": [
+          {
+            "minute": "10′",
+            "type": "yellow",
+            "player": "Aleix García",
+            "crestId": "00000B",
+            "team": "Bayer 04 Leverkusen",
+            "teamSide": "away"
+          }
+        ],
         "subs": [],
-        "checkedAt": "2026-11-29T18:40:52.810Z"
+        "checkedAt": "2026-11-29T18:42:04.410Z"
       },
       "83247": {
         "matchId": "83247",
@@ -5372,7 +5381,7 @@
         "away": "RB Leipzig",
         "round": 11,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       },
       "83250": {
         "matchId": "83250",
