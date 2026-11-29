@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:43:07.913Z",
+  "updatedAt": "2026-11-29T18:44:10.810Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5237,10 +5237,18 @@
             "crestId": "00000B",
             "team": "Bayer 04 Leverkusen",
             "teamSide": "away"
+          },
+          {
+            "minute": "12′",
+            "type": "yellow",
+            "player": "Waldemar Anton",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
           }
         ],
         "subs": [],
-        "checkedAt": "2026-11-29T18:43:07.760Z"
+        "checkedAt": "2026-11-29T18:44:10.666Z"
       },
       "83247": {
         "matchId": "83247",
