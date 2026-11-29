@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:02:26.911Z",
+  "updatedAt": "2026-11-29T20:07:36.738Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5257,6 +5257,14 @@
         ],
         "subs": [
           {
+            "minute": "76′",
+            "in": "Malik Tillman",
+            "out": "Afonso Moreira",
+            "crestId": "00000B",
+            "team": "Bayer 04 Leverkusen",
+            "teamSide": "away"
+          },
+          {
             "minute": "70′",
             "in": "Carney Chukwuemeka",
             "out": "Maximilian Beier",
@@ -5305,7 +5313,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-11-29T20:02:26.760Z"
+        "checkedAt": "2026-11-29T20:07:36.591Z"
       },
       "83247": {
         "matchId": "83247",
