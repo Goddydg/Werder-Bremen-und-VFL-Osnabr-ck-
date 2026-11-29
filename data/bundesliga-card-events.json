@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:44:10.810Z",
+  "updatedAt": "2026-11-29T19:10:56.137Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5247,8 +5247,17 @@
             "teamSide": "home"
           }
         ],
-        "subs": [],
-        "checkedAt": "2026-11-29T18:44:10.666Z"
+        "subs": [
+          {
+            "minute": "39′",
+            "in": "Fabio Silva",
+            "out": "Konstantinos Karetsas",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-11-29T19:10:55.985Z"
       },
       "83247": {
         "matchId": "83247",
