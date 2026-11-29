@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:10:56.137Z",
+  "updatedAt": "2026-11-29T19:20:12.644Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5245,6 +5245,14 @@
             "crestId": "000007",
             "team": "Borussia Dortmund",
             "teamSide": "home"
+          },
+          {
+            "minute": "45+4′",
+            "type": "yellow",
+            "player": "Felix Nmecha",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
           }
         ],
         "subs": [
@@ -5257,7 +5265,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-11-29T19:10:55.985Z"
+        "checkedAt": "2026-11-29T19:20:12.490Z"
       },
       "83247": {
         "matchId": "83247",
