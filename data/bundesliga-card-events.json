@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:53:07.969Z",
+  "updatedAt": "2026-11-29T19:54:10.859Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5257,6 +5257,14 @@
         ],
         "subs": [
           {
+            "minute": "62′",
+            "in": "Julian Ryerson",
+            "out": "Serhou Guirassy",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
             "minute": "61′",
             "in": "Moussa Diaby",
             "out": "Nathan Tella",
@@ -5273,7 +5281,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-11-29T19:53:07.820Z"
+        "checkedAt": "2026-11-29T19:54:10.707Z"
       },
       "83247": {
         "matchId": "83247",
