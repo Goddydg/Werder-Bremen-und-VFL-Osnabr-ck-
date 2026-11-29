@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:01:23.873Z",
+  "updatedAt": "2026-11-29T20:02:26.911Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5258,6 +5258,22 @@
         "subs": [
           {
             "minute": "70′",
+            "in": "Carney Chukwuemeka",
+            "out": "Maximilian Beier",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "70′",
+            "in": "Ethan Nwaneri",
+            "out": "Jobe Bellingham",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "70′",
             "in": "Ramy Bensebaini",
             "out": "Waldemar Anton",
             "crestId": "000007",
@@ -5289,7 +5305,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-11-29T20:01:23.721Z"
+        "checkedAt": "2026-11-29T20:02:26.760Z"
       },
       "83247": {
         "matchId": "83247",
