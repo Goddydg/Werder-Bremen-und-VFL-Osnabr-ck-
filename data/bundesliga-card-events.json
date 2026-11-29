@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:19:58.316Z",
+  "updatedAt": "2026-11-29T20:25:08.184Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5329,7 +5329,8 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-11-29T20:19:58.169Z"
+        "checkedAt": "2026-11-29T20:25:08.032Z",
+        "finalChecked": true
       },
       "83247": {
         "matchId": "83247",
