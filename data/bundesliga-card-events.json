@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:24:02.110Z",
+  "updatedAt": "2026-11-29T18:39:41.708Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5215,6 +5215,16 @@
         "cards": [],
         "finalAttempts": 3
       },
+      "83246": {
+        "matchId": "83246",
+        "home": "Borussia Dortmund",
+        "away": "Bayer 04 Leverkusen",
+        "round": 11,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/borussia-dortmund-vs-bayer-04-leverkusen/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-11-29T18:39:34.661Z"
+      },
       "83247": {
         "matchId": "83247",
         "home": "VfB Stuttgart",
@@ -5225,6 +5235,144 @@
         "subs": [],
         "checkedAt": "2026-11-28T21:06:04.906Z",
         "finalChecked": true
+      },
+      "83248": {
+        "matchId": "83248",
+        "home": "TSG Hoffenheim",
+        "away": "FC Augsburg",
+        "round": 11,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/tsg-hoffenheim-vs-fc-augsburg/liveticker/",
+        "cards": [
+          {
+            "minute": "56′",
+            "type": "yellow",
+            "player": "Daghim legt den Ball auf der rechten Seite an"
+          },
+          {
+            "minute": "56′",
+            "type": "yellow",
+            "player": "Hennes Behrens",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "20′",
+            "type": "red",
+            "player": "Mats Rots",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "home"
+          },
+          {
+            "minute": "18′",
+            "type": "yellow",
+            "player": "Bah lässt Wimmer auflaufen und sieht dafür fol",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "18′",
+            "type": "yellow",
+            "player": "Juma Bah",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "84′",
+            "in": "Youngwoo Seol",
+            "out": "Calvin Brackelmann",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "83′",
+            "in": "Cajetan Lenz",
+            "out": "Leon Avdullahu",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "in": "Loris Husic",
+            "out": "Hennes Behrens",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "71′",
+            "in": "Max Moerstedt",
+            "out": "Andrej Kramarić",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "home"
+          },
+          {
+            "minute": "61′",
+            "in": "Adam Hložek",
+            "out": "Tim Lemperle",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "home"
+          },
+          {
+            "minute": "61′",
+            "in": "Fisnik Asllani",
+            "out": "Patrick Wimmer",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "home"
+          },
+          {
+            "minute": "57′",
+            "in": "Arijon Ibrahimović",
+            "out": "Alexis Claude-Maurice",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "57′",
+            "in": "Rodrigo Ribeiro",
+            "out": "Michael Gregoritsch",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+10′",
+            "in": "Tim Schnitzer",
+            "out": "Juma Bah",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+10′",
+            "in": "Bernardo",
+            "out": "Bambasé Conté",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-11-29T18:39:33.656Z",
+        "finalChecked": true
+      },
+      "83249": {
+        "matchId": "83249",
+        "home": "SC Freiburg",
+        "away": "RB Leipzig",
+        "round": 11,
+        "cards": [],
+        "finalAttempts": 1
       },
       "83250": {
         "matchId": "83250",
@@ -12050,6 +12198,354 @@
           }
         ],
         "checkedAt": "2026-11-28T13:56:42.899Z",
+        "finalChecked": true
+      },
+      "83715": {
+        "matchId": "83715",
+        "home": "1. FC Magdeburg",
+        "away": "Energie Cottbus",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/13/1-fc-magdeburg-vs-fc-energie-cottbus/liveticker/",
+        "cards": [
+          {
+            "minute": "45+5′",
+            "type": "yellow",
+            "player": "Tobias Müller",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "34′",
+            "type": "yellow",
+            "player": "Lukas Michelbrink",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "89′",
+            "in": "Magnus Baars",
+            "out": "Baris Atik",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "83′",
+            "in": "Roko Šimić",
+            "out": "Mateusz Żukowski",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "83′",
+            "in": "Tony Reitz",
+            "out": "Moritz-Broni Kwarteng",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "80′",
+            "in": "Ryan Malone",
+            "out": "Dominik Pelivan",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "65′",
+            "in": "Daniel Heber",
+            "out": "Tobias Müller",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "60′",
+            "in": "Axel Borgmann",
+            "out": "Jannis Boziaris",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "60′",
+            "in": "Justin Butler",
+            "out": "Leonardo Bittencourt",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+9′",
+            "in": "Herbert Bockhorn",
+            "out": "Pierre Nadjombe",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-11-29T18:39:39.669Z",
+        "finalChecked": true
+      },
+      "83717": {
+        "matchId": "83717",
+        "home": "Eintracht Braunschweig",
+        "away": "VfL Wolfsburg",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/13/eintracht-braunschweig-vs-vfl-wolfsburg/liveticker/",
+        "cards": [
+          {
+            "minute": "90+3′",
+            "type": "yellow",
+            "player": "Jovan Mijatović",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "86′",
+            "type": "yellow",
+            "player": "Joakim Mæhle",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "63′",
+            "type": "yellow",
+            "player": "Robert Glatzel",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "33′",
+            "type": "yellow",
+            "player": "Vinicius Souza",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "30′",
+            "type": "yellow",
+            "player": "Muhammed Damar",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "25′",
+            "type": "yellow",
+            "player": "Lars Kornetka",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "86′",
+            "in": "Kilian Fischer",
+            "out": "Alexander Bernhardsson",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "86′",
+            "in": "Jovan Mijatović",
+            "out": "Noah Katterbach",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "79′",
+            "in": "Alessio Besio",
+            "out": "Fabian Reese",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "78′",
+            "in": "Abdel-Haq Awali",
+            "out": "Aaron Opoku",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "78′",
+            "in": "Elvis Rexhbeçaj",
+            "out": "Yannick Gerhardt",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "62′",
+            "in": "Fraser Hornby",
+            "out": "Muhammed Damar",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "58′",
+            "in": "Jan Urbich",
+            "out": "Maximilian Entrup",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-11-29T18:39:40.684Z",
+        "finalChecked": true
+      },
+      "83719": {
+        "matchId": "83719",
+        "home": "SpVgg Greuther Fürth",
+        "away": "DSC Arminia Bielefeld",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/13/spvgg-greuther-fuerth-vs-dsc-arminia-bielefeld/liveticker/",
+        "cards": [
+          {
+            "minute": "85′",
+            "type": "yellow",
+            "player": "Nach einem Foul von Heuer bekommt der Innevert"
+          },
+          {
+            "minute": "85′",
+            "type": "yellow",
+            "player": "Jannis Heuer",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "type": "yellow",
+            "player": "Jensen hält Klaus bei einem Gegenstoß fest und",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          },
+          {
+            "minute": "75′",
+            "type": "yellow",
+            "player": "Leon Jensen",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          },
+          {
+            "minute": "32′",
+            "type": "yellow",
+            "player": "Paul Will",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "home"
+          },
+          {
+            "minute": "12′",
+            "type": "yellow",
+            "player": "Großer kann sich auf der rechten Seite im Lauf",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          },
+          {
+            "minute": "12′",
+            "type": "yellow",
+            "player": "Maximilian Großer",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90′",
+            "in": "Doni Arifi",
+            "out": "Dennis Srbeny",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "home"
+          },
+          {
+            "minute": "82′",
+            "in": "Benjamin Zank",
+            "out": "Aaron Keller",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "home"
+          },
+          {
+            "minute": "82′",
+            "in": "Lukas Reich",
+            "out": "Jannik Dehm",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "home"
+          },
+          {
+            "minute": "82′",
+            "in": "Benjamin Boakye",
+            "out": "Joel Grodowski",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          },
+          {
+            "minute": "82′",
+            "in": "Leon Schneider",
+            "out": "Leon Jensen",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          },
+          {
+            "minute": "68′",
+            "in": "Joel Felix",
+            "out": "Maximilian Großer",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          },
+          {
+            "minute": "68′",
+            "in": "Isaiah Young",
+            "out": "Monju Momuluh",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "away"
+          },
+          {
+            "minute": "61′",
+            "in": "Omar Sillah",
+            "out": "Shinta Appelkamp",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "home"
+          },
+          {
+            "minute": "61′",
+            "in": "Faton Ademi",
+            "out": "Ole Pohlmann",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-11-29T18:39:41.706Z",
         "finalChecked": true
       },
       "83722": {
