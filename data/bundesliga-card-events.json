@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:42:04.985Z",
+  "updatedAt": "2026-11-29T18:43:07.913Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5229,10 +5229,18 @@
             "crestId": "00000B",
             "team": "Bayer 04 Leverkusen",
             "teamSide": "away"
+          },
+          {
+            "minute": "9′",
+            "type": "yellow",
+            "player": "Aleix García",
+            "crestId": "00000B",
+            "team": "Bayer 04 Leverkusen",
+            "teamSide": "away"
           }
         ],
         "subs": [],
-        "checkedAt": "2026-11-29T18:42:04.410Z"
+        "checkedAt": "2026-11-29T18:43:07.760Z"
       },
       "83247": {
         "matchId": "83247",
