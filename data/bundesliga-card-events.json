@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:25:08.184Z",
+  "updatedAt": "2026-12-04T23:07:47.830Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -5952,6 +5952,23 @@
           }
         ],
         "checkedAt": "2026-11-28T21:06:03.986Z",
+        "finalChecked": true
+      },
+      "83255": {
+        "matchId": "83255",
+        "home": "FC Bayern München",
+        "away": "SC Paderborn 07",
+        "round": 12,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12/fc-bayern-muenchen-vs-sc-paderborn-07/liveticker/",
+        "cards": [
+          {
+            "minute": "",
+            "type": "red",
+            "player": "Kimmich"
+          }
+        ],
+        "subs": [],
+        "checkedAt": "2026-12-04T23:07:40.001Z",
         "finalChecked": true
       }
     },
@@ -12770,6 +12787,224 @@
           }
         ],
         "checkedAt": "2026-11-28T21:24:02.108Z",
+        "finalChecked": true
+      },
+      "83741": {
+        "matchId": "83741",
+        "home": "DSC Arminia Bielefeld",
+        "away": "Dynamo Dresden",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/dsc-arminia-bielefeld-vs-sg-dynamo-dresden/liveticker/",
+        "cards": [
+          {
+            "minute": "49′",
+            "type": "yellow",
+            "player": "Henri Koudossou",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "37′",
+            "type": "yellow",
+            "player": "Jakob Lemmer",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90′",
+            "in": "Sam Schreck",
+            "out": "Leon Jensen",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "83′",
+            "in": "Tim Handwerker",
+            "out": "Arne Sicker",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "83′",
+            "in": "Felix Hagmann",
+            "out": "Henri Koudossou",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "77′",
+            "in": "Tobias Raschl",
+            "out": "Lukas Boeder",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "77′",
+            "in": "Niklas Hauptmann",
+            "out": "Patrice Čović",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "in": "Ben Bobzien",
+            "out": "Jakob Lemmer",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "in": "Vincent Vermeij",
+            "out": "Christoph Daferner",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "64′",
+            "in": "Isaiah Young",
+            "out": "Monju Momuluh",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "64′",
+            "in": "David Min",
+            "out": "Benjamin Boakye",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+2′",
+            "in": "Nicolai Rapp",
+            "out": "Thomas Keller",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-04T23:07:41.156Z",
+        "finalChecked": true
+      },
+      "83742": {
+        "matchId": "83742",
+        "home": "Energie Cottbus",
+        "away": "VfL Osnabrück",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/fc-energie-cottbus-vs-vfl-osnabrueck/liveticker/",
+        "cards": [
+          {
+            "minute": "88′",
+            "type": "yellow",
+            "player": "Robin Fabinski",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "75′",
+            "type": "yellow",
+            "player": "Moritz Hannemann",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "71′",
+            "type": "yellow",
+            "player": "Ryan Malone",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "85′",
+            "in": "Luca Raimund",
+            "out": "Ismail Badjie",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "85′",
+            "in": "Konrad Faber",
+            "out": "Patrick Kammerbauer",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "85′",
+            "in": "Dominik Pelivan",
+            "out": "Lukas Michelbrink",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "73′",
+            "in": "Bernd Riesselmann",
+            "out": "Jonathan Gómez",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "73′",
+            "in": "Jonathan Wensing",
+            "out": "Bjarke Jacobsen",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "63′",
+            "in": "Ryan Malone",
+            "out": "Tim Campulka",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "63′",
+            "in": "Axel Borgmann",
+            "out": "Christian Kinsombi",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "63′",
+            "in": "Moritz Hannemann",
+            "out": "Jannis Boziaris",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+4′",
+            "in": "Leon Opitz",
+            "out": "Robin Meißner",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-04T23:07:47.828Z",
         "finalChecked": true
       }
     }
