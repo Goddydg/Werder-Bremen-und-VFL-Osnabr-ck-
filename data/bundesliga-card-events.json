@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:57:37.163Z",
+  "updatedAt": "2026-12-05T13:58:48.933Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12827,6 +12827,14 @@
             "crestId": "00000W",
             "team": "SpVgg Greuther Fürth",
             "teamSide": "away"
+          },
+          {
+            "minute": "90+2′",
+            "type": "yellow",
+            "player": "Heiko Vogel",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
           }
         ],
         "subs": [
@@ -12895,7 +12903,8 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:57:27.748Z"
+        "checkedAt": "2026-12-05T13:58:40.670Z",
+        "finalChecked": true
       },
       "83735": {
         "matchId": "83735",
@@ -12903,7 +12912,7 @@
         "away": "VfL Bochum",
         "round": 14,
         "cards": [],
-        "finalAttempts": 1
+        "finalAttempts": 2
       },
       "83738": {
         "matchId": "83738",
