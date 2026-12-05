@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:07:47.830Z",
+  "updatedAt": "2026-12-05T13:27:35.822Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12788,6 +12788,78 @@
         ],
         "checkedAt": "2026-11-28T21:24:02.108Z",
         "finalChecked": true
+      },
+      "83733": {
+        "matchId": "83733",
+        "home": "1. FC Kaiserslautern",
+        "away": "SpVgg Greuther Fürth",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/1-fc-kaiserslautern-vs-spvgg-greuther-fuerth/liveticker/",
+        "cards": [
+          {
+            "minute": "56′",
+            "type": "yellow",
+            "player": "Alex Murphy",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "65′",
+            "in": "Aaron Keller",
+            "out": "Ole Pohlmann",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
+            "minute": "29′",
+            "in": "Thierry Tazemeta",
+            "out": "Miloš Luković",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "home"
+          },
+          {
+            "minute": "29′",
+            "in": "Fabian Kunze",
+            "out": "David Schramm",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-05T13:27:23.847Z"
+      },
+      "83738": {
+        "matchId": "83738",
+        "home": "Karlsruher SC",
+        "away": "Holstein Kiel",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/karlsruher-sc-vs-holstein-kiel/liveticker/",
+        "cards": [
+          {
+            "minute": "42′",
+            "type": "yellow",
+            "player": "Andu Kelati",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "45+2′",
+            "in": "Viktor Bergh",
+            "out": "Deniz Ofli",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-05T13:27:35.821Z"
       },
       "83741": {
         "matchId": "83741",
