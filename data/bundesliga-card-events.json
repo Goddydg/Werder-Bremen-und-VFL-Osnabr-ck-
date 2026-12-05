@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:51:36.877Z",
+  "updatedAt": "2026-12-05T13:55:12.426Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12811,6 +12811,14 @@
             "crestId": "00000I",
             "team": "1. FC Kaiserslautern",
             "teamSide": "home"
+          },
+          {
+            "minute": "90+3′",
+            "type": "yellow",
+            "player": "Felix Klaus",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
           }
         ],
         "subs": [
@@ -12879,7 +12887,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:51:27.558Z"
+        "checkedAt": "2026-12-05T13:55:03.128Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12971,7 +12979,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:51:36.876Z"
+        "checkedAt": "2026-12-05T13:55:12.425Z"
       },
       "83741": {
         "matchId": "83741",
