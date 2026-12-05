@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:39:37.226Z",
+  "updatedAt": "2026-12-05T13:40:50.133Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12816,6 +12816,14 @@
         "subs": [
           {
             "minute": "77′",
+            "in": "Jacob Rasmussen",
+            "out": "Ibrahim Kanaté",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "home"
+          },
+          {
+            "minute": "77′",
             "in": "Benjamin Zank",
             "out": "Faton Ademi",
             "crestId": "00000W",
@@ -12863,7 +12871,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:39:27.742Z"
+        "checkedAt": "2026-12-05T13:40:40.833Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12939,7 +12947,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:39:37.225Z"
+        "checkedAt": "2026-12-05T13:40:50.132Z"
       },
       "83741": {
         "matchId": "83741",
