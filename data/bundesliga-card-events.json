@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:45:37.123Z",
+  "updatedAt": "2026-12-05T13:49:12.766Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12879,7 +12879,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:45:27.826Z"
+        "checkedAt": "2026-12-05T13:49:03.472Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12898,6 +12898,14 @@
           }
         ],
         "subs": [
+          {
+            "minute": "89′",
+            "in": "Sebastian Schonlau",
+            "out": "Lasse Rosenboom",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
           {
             "minute": "77′",
             "in": "Giorgi Kvilitaia",
@@ -12955,7 +12963,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:45:37.121Z"
+        "checkedAt": "2026-12-05T13:49:12.764Z"
       },
       "83741": {
         "matchId": "83741",
