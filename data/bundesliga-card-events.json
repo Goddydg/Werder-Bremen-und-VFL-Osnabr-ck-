@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:25:23.682Z",
+  "updatedAt": "2026-12-05T21:26:49.358Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -6163,7 +6163,7 @@
         "away": "TSG Hoffenheim",
         "round": 12,
         "cards": [],
-        "finalAttempts": 1
+        "finalAttempts": 2
       },
       "83259": {
         "matchId": "83259",
@@ -13363,6 +13363,163 @@
         "checkedAt": "2026-11-28T21:24:02.108Z",
         "finalChecked": true
       },
+      "83731": {
+        "matchId": "83731",
+        "home": "Hannover 96",
+        "away": "Hertha BSC",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/hannover-96-vs-hertha-bsc/liveticker/",
+        "cards": [
+          {
+            "minute": "90+4′",
+            "type": "yellow",
+            "player": "Pascal Klemens",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "90+2′",
+            "type": "yellow",
+            "player": "Kevin Sessa",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "90′",
+            "type": "yellow",
+            "player": "Josip Brekalo",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "82′",
+            "type": "yellow",
+            "player": "Oluwaseun Adewumi",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "70′",
+            "type": "yellow",
+            "player": "Stefán Teitur Thórdarson",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "61′",
+            "type": "yellow",
+            "player": "Mustapha Bundu",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "49′",
+            "type": "yellow",
+            "player": "Bastian Allgeier",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "40′",
+            "type": "yellow",
+            "player": "Sebastian Grønning",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "37′",
+            "type": "yellow",
+            "player": "Jean Hugonet",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "83′",
+            "in": "Selim Telib",
+            "out": "Jón Dagur Thorsteinsson",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "83′",
+            "in": "Milo Barde",
+            "out": "Waniss Taïbi",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "82′",
+            "in": "Pascal Klemens",
+            "out": "Linus Gechter",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "66′",
+            "in": "Julian Eitschberger",
+            "out": "Mads Pedersen",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "59′",
+            "in": "Ime Okon",
+            "out": "Bastian Allgeier",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "59′",
+            "in": "Lars Gindorf",
+            "out": "Kolja Oudenne",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "59′",
+            "in": "Hayate Matsuda",
+            "out": "Franz Roggow",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "59′",
+            "in": "Mustapha Bundu",
+            "out": "Husseyn Chakroun",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "21′",
+            "in": "Sebastian Grønning",
+            "out": "Gustaf Nilsson",
+            "crestId": "00000Z",
+            "team": "Hertha BSC",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-05T21:26:49.356Z",
+        "finalChecked": true
+      },
       "83733": {
         "matchId": "83733",
         "home": "1. FC Kaiserslautern",
@@ -13486,7 +13643,7 @@
         "away": "VfL Bochum",
         "round": 14,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       },
       "83738": {
         "matchId": "83738",
