@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:28:48.554Z",
+  "updatedAt": "2026-12-05T13:31:12.778Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12803,6 +12803,14 @@
             "crestId": "00000I",
             "team": "1. FC Kaiserslautern",
             "teamSide": "home"
+          },
+          {
+            "minute": "69′",
+            "type": "yellow-red",
+            "player": "Alex Murphy",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "home"
           }
         ],
         "subs": [
@@ -12831,7 +12839,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:28:39.242Z"
+        "checkedAt": "2026-12-05T13:31:03.478Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12883,7 +12891,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:28:48.552Z"
+        "checkedAt": "2026-12-05T13:31:12.777Z"
       },
       "83741": {
         "matchId": "83741",
