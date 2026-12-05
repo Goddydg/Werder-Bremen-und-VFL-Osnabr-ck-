@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:26:49.358Z",
+  "updatedAt": "2026-12-05T21:28:01.232Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -6163,7 +6163,7 @@
         "away": "TSG Hoffenheim",
         "round": 12,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       },
       "83259": {
         "matchId": "83259",
