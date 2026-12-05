@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:55:12.426Z",
+  "updatedAt": "2026-12-05T13:57:37.163Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12819,6 +12819,14 @@
             "crestId": "00000W",
             "team": "SpVgg Greuther Fürth",
             "teamSide": "away"
+          },
+          {
+            "minute": "90+6′",
+            "type": "yellow",
+            "player": "Dennis Srbeny",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
           }
         ],
         "subs": [
@@ -12887,7 +12895,15 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:55:03.128Z"
+        "checkedAt": "2026-12-05T13:57:27.748Z"
+      },
+      "83735": {
+        "matchId": "83735",
+        "home": "1. FC Nürnberg",
+        "away": "VfL Bochum",
+        "round": 14,
+        "cards": [],
+        "finalAttempts": 1
       },
       "83738": {
         "matchId": "83738",
@@ -12979,7 +12995,8 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:55:12.425Z"
+        "checkedAt": "2026-12-05T13:57:37.162Z",
+        "finalChecked": true
       },
       "83741": {
         "matchId": "83741",
