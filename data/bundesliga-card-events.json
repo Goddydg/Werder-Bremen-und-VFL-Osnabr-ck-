@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:31:12.778Z",
+  "updatedAt": "2026-12-05T13:35:59.856Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12815,6 +12815,22 @@
         ],
         "subs": [
           {
+            "minute": "73′",
+            "in": "Leon Robinson",
+            "out": "Naatan Skyttä",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "home"
+          },
+          {
+            "minute": "73′",
+            "in": "Marlon Ritter",
+            "out": "Mário Sauer",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "home"
+          },
+          {
             "minute": "65′",
             "in": "Aaron Keller",
             "out": "Ole Pohlmann",
@@ -12839,7 +12855,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:31:03.478Z"
+        "checkedAt": "2026-12-05T13:35:50.521Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12858,6 +12874,14 @@
           }
         ],
         "subs": [
+          {
+            "minute": "77′",
+            "in": "Ikem Ugoh",
+            "out": "Andu Kelati",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
           {
             "minute": "63′",
             "in": "Leon Parduzi",
@@ -12891,7 +12915,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:31:12.777Z"
+        "checkedAt": "2026-12-05T13:35:59.854Z"
       },
       "83741": {
         "matchId": "83741",
