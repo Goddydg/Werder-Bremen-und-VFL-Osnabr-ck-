@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:35:59.856Z",
+  "updatedAt": "2026-12-05T13:37:12.948Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12855,7 +12855,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:35:50.521Z"
+        "checkedAt": "2026-12-05T13:37:03.617Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12874,6 +12874,22 @@
           }
         ],
         "subs": [
+          {
+            "minute": "77′",
+            "in": "Giorgi Kvilitaia",
+            "out": "Phil Harres",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "77′",
+            "in": "Faride Alidou",
+            "out": "Gyan de Regt",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
           {
             "minute": "77′",
             "in": "Ikem Ugoh",
@@ -12915,7 +12931,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:35:59.854Z"
+        "checkedAt": "2026-12-05T13:37:12.947Z"
       },
       "83741": {
         "matchId": "83741",
