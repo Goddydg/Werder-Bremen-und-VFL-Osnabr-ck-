@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:37:12.948Z",
+  "updatedAt": "2026-12-05T13:39:37.226Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12815,6 +12815,14 @@
         ],
         "subs": [
           {
+            "minute": "77′",
+            "in": "Benjamin Zank",
+            "out": "Faton Ademi",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
             "minute": "73′",
             "in": "Leon Robinson",
             "out": "Naatan Skyttä",
@@ -12855,7 +12863,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:37:03.617Z"
+        "checkedAt": "2026-12-05T13:39:27.742Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12931,7 +12939,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:37:12.947Z"
+        "checkedAt": "2026-12-05T13:39:37.225Z"
       },
       "83741": {
         "matchId": "83741",
