@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:40:50.133Z",
+  "updatedAt": "2026-12-05T13:45:37.123Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -12815,6 +12815,14 @@
         ],
         "subs": [
           {
+            "minute": "83′",
+            "in": "Mika Wallentowitz",
+            "out": "Lukas Reich",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
             "minute": "77′",
             "in": "Jacob Rasmussen",
             "out": "Ibrahim Kanaté",
@@ -12871,7 +12879,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:40:40.833Z"
+        "checkedAt": "2026-12-05T13:45:27.826Z"
       },
       "83738": {
         "matchId": "83738",
@@ -12947,7 +12955,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-05T13:40:50.132Z"
+        "checkedAt": "2026-12-05T13:45:37.121Z"
       },
       "83741": {
         "matchId": "83741",
