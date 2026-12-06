@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:28:01.232Z",
+  "updatedAt": "2026-12-06T18:55:29.948Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -6544,6 +6544,139 @@
         ],
         "checkedAt": "2026-12-05T21:25:21.780Z",
         "finalChecked": true
+      },
+      "83262": {
+        "matchId": "83262",
+        "home": "FC Schalke 04",
+        "away": "Borussia Dortmund",
+        "round": 12,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12/fc-schalke-04-vs-borussia-dortmund/liveticker/",
+        "cards": [
+          {
+            "minute": "90+3′",
+            "type": "yellow",
+            "player": "Felix Nmecha",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "90+3′",
+            "type": "yellow",
+            "player": "Hasan Kuruçay",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "86′",
+            "type": "yellow",
+            "player": "Vitalie Becker",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "15′",
+            "type": "yellow",
+            "player": "Mertcan Ayhan",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90+2′",
+            "in": "Kauã Prates",
+            "out": "Filippo Mane",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "90+2′",
+            "in": "Ethan Nwaneri",
+            "out": "Maximilian Beier",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "86′",
+            "in": "Jan-Luca Riedl",
+            "out": "Serhou Guirassy",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "86′",
+            "in": "Junior Adamu",
+            "out": "Nikola Katić",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "81′",
+            "in": "Janik Bachmann",
+            "out": "Dejan Ljubičić",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "in": "Edin Džeko",
+            "out": "Moussa Sylla",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "in": "Adrian Gantenbein",
+            "out": "Robin Gosens",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "69′",
+            "in": "Marcel Sabitzer",
+            "out": "Jobe Bellingham",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "in": "Carney Chukwuemeka",
+            "out": "Fabio Silva",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+2′",
+            "in": "Hee Chan Hwang",
+            "out": "Adil Aouchiche",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-06T18:55:14.353Z",
+        "finalChecked": true
+      },
+      "83263": {
+        "matchId": "83263",
+        "home": "SV 07 Elversberg",
+        "away": "VfB Stuttgart",
+        "round": 12,
+        "cards": [],
+        "finalAttempts": 1
       }
     },
     "bl2": {
@@ -13363,6 +13496,158 @@
         "checkedAt": "2026-11-28T21:24:02.108Z",
         "finalChecked": true
       },
+      "83726": {
+        "matchId": "83726",
+        "home": "VfL Wolfsburg",
+        "away": "1. FC Magdeburg",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/vfl-wolfsburg-vs-1-fc-magdeburg/liveticker/",
+        "cards": [
+          {
+            "minute": "90+1′",
+            "type": "yellow",
+            "player": "Muhammed Damar",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "90+1′",
+            "type": "yellow",
+            "player": "Magnus Baars",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "85′",
+            "type": "yellow",
+            "player": "Maximilian Arnold",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "79′",
+            "type": "yellow",
+            "player": "Cleiton",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "69′",
+            "type": "yellow",
+            "player": "Fabian Reese",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "67′",
+            "type": "yellow",
+            "player": "Mateusz Żukowski",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "67′",
+            "type": "yellow",
+            "player": "Timon Wellenreuther",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "86′",
+            "in": "Magnus Baars",
+            "out": "Baris Atik",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "86′",
+            "in": "Tony Reitz",
+            "out": "Moritz-Broni Kwarteng",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "78′",
+            "in": "Richmond Tachie",
+            "out": "Emmanuel Iyoha",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "64′",
+            "in": "Saël Kumbedi",
+            "out": "Aaron Zehnter",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "64′",
+            "in": "Alessio Besio",
+            "out": "Alexander Bernhardsson",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "64′",
+            "in": "Pharell Hensel",
+            "out": "Bence Dárdai",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "64′",
+            "in": "Falko Michel",
+            "out": "Felipe Chávez",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+2′",
+            "in": "Daniel Heber",
+            "out": "Tobias Müller",
+            "crestId": "000N5D",
+            "team": "1. FC Magdeburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+2′",
+            "in": "Cleiton",
+            "out": "Elvis Rexhbeçaj",
+            "crestId": "000003",
+            "team": "VfL Wolfsburg",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-06T18:55:27.266Z",
+        "finalChecked": true
+      },
+      "83729": {
+        "matchId": "83729",
+        "home": "FC St. Pauli",
+        "away": "1. FC Heidenheim 1846",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/fc-st-pauli-vs-1-fc-heidenheim-1846/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-06T18:55:28.294Z",
+        "finalChecked": true
+      },
       "83731": {
         "matchId": "83731",
         "home": "Hannover 96",
@@ -13518,6 +13803,131 @@
           }
         ],
         "checkedAt": "2026-12-05T21:26:49.356Z",
+        "finalChecked": true
+      },
+      "83732": {
+        "matchId": "83732",
+        "home": "SV Darmstadt 98",
+        "away": "Eintracht Braunschweig",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/14/sv-darmstadt-98-vs-eintracht-braunschweig/liveticker/",
+        "cards": [
+          {
+            "minute": "90′",
+            "type": "yellow",
+            "player": "Milan Smit",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "89′",
+            "type": "yellow",
+            "player": "Florian Kohfeldt",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "87′",
+            "type": "yellow",
+            "player": "Aleksandar Vukotić",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "73′",
+            "type": "yellow",
+            "player": "Raoul Petretta",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "17′",
+            "type": "yellow",
+            "player": "Lars Kehl",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "15′",
+            "type": "yellow",
+            "player": "Lukas Frenkert",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "88′",
+            "in": "Florian Kleinhansl",
+            "out": "Noah Weißhaupt",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "88′",
+            "in": "Junior Zé",
+            "out": "Max Marie",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "81′",
+            "in": "Merveille Papela",
+            "out": "Marco Richter",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "69′",
+            "in": "Jovan Mijatović",
+            "out": "Robin Heußer",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "59′",
+            "in": "Jan Urbich",
+            "out": "Maximilian Entrup",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "58′",
+            "in": "Fynn-Luca Lakenmacher",
+            "out": "Lars Kehl",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+1′",
+            "in": "Mehmet Can Aydın",
+            "out": "Fabio Di Michele Sanchez",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+1′",
+            "in": "Noah Katterbach",
+            "out": "Lukas Frenkert",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-06T18:55:29.946Z",
         "finalChecked": true
       },
       "83733": {
