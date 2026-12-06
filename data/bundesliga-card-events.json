@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:56:41.466Z",
+  "updatedAt": "2026-12-06T18:57:52.713Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -6676,7 +6676,7 @@
         "away": "VfB Stuttgart",
         "round": 12,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       }
     },
     "bl2": {
