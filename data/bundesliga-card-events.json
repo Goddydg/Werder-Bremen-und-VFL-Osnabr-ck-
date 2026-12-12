@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:34:10.867Z",
+  "updatedAt": "2026-12-12T23:35:29.066Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7202,7 +7202,7 @@
         "away": "SV 07 Elversberg",
         "round": 13,
         "cards": [],
-        "finalAttempts": 1
+        "finalAttempts": 2
       }
     },
     "bl2": {
@@ -14903,6 +14903,118 @@
         "checkedAt": "2026-12-12T23:34:10.865Z",
         "finalChecked": true
       },
+      "83745": {
+        "matchId": "83745",
+        "home": "Dynamo Dresden",
+        "away": "Energie Cottbus",
+        "round": 15,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/15/sg-dynamo-dresden-vs-fc-energie-cottbus/liveticker/",
+        "cards": [
+          {
+            "minute": "61′",
+            "type": "yellow",
+            "player": "Ben Bobzien",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "home"
+          },
+          {
+            "minute": "61′",
+            "type": "yellow",
+            "player": "Justin Butler",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "26′",
+            "type": "yellow",
+            "player": "Fousseny Doumbia",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "85′",
+            "in": "Fabian Balg",
+            "out": "Tolcay Ciğerci",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "85′",
+            "in": "Aaron Reschke",
+            "out": "Christian Kinsombi",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "82′",
+            "in": "Jakob Lemmer",
+            "out": "Ben Bobzien",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "home"
+          },
+          {
+            "minute": "70′",
+            "in": "Christoph Daferner",
+            "out": "Vincent Vermeij",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "home"
+          },
+          {
+            "minute": "70′",
+            "in": "Ahmet Muhamedbegović",
+            "out": "Nicolai Rapp",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "home"
+          },
+          {
+            "minute": "62′",
+            "in": "Moritz Hannemann",
+            "out": "Fousseny Doumbia",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "61′",
+            "in": "Jannis Boziaris",
+            "out": "Lukas Michelbrink",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+5′",
+            "in": "Axel Borgmann",
+            "out": "Dmytro Bogdanov",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-12T23:35:29.063Z",
+        "finalChecked": true
+      },
+      "83746": {
+        "matchId": "83746",
+        "home": "Holstein Kiel",
+        "away": "Hannover 96",
+        "round": 15,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/15/holstein-kiel-vs-hannover-96/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-12T23:35:22.961Z",
+        "finalChecked": true
+      },
       "83747": {
         "matchId": "83747",
         "home": "DSC Arminia Bielefeld",
@@ -15045,6 +15157,136 @@
         "cards": [],
         "subs": [],
         "checkedAt": "2026-12-12T07:54:21.348Z",
+        "finalChecked": true
+      },
+      "83749": {
+        "matchId": "83749",
+        "home": "Eintracht Braunschweig",
+        "away": "Karlsruher SC",
+        "round": 15,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/15/eintracht-braunschweig-vs-karlsruher-sc/liveticker/",
+        "cards": [
+          {
+            "minute": "90+3′",
+            "type": "yellow",
+            "player": "Jan Urbich",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "84′",
+            "type": "yellow",
+            "player": "Deniz Ofli",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "78′",
+            "type": "yellow",
+            "player": "Max Marie",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "64′",
+            "type": "yellow",
+            "player": "Es ist nicht ganz klar wofür genau"
+          },
+          {
+            "minute": "63′",
+            "type": "yellow",
+            "player": "Samuele Di Benedetto",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+5′",
+            "type": "yellow",
+            "player": "Tim Civeja",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "33′",
+            "type": "yellow",
+            "player": "Paul Scholl",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "6′",
+            "type": "yellow",
+            "player": "Florian Flick",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "79′",
+            "in": "Jovan Mijatović",
+            "out": "Yann Sturm",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "73′",
+            "in": "John Davis Meyer",
+            "out": "Shio Fukuda",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "58′",
+            "in": "Jan Urbich",
+            "out": "Maximilian Entrup",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+6′",
+            "in": "Danyal Zor",
+            "out": "Tim Civeja",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+6′",
+            "in": "Lilian Egloff",
+            "out": "Kevin Wiethaup",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+6′",
+            "in": "Viktor Bergh",
+            "out": "Paul Scholl",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+5′",
+            "in": "Samuele Di Benedetto",
+            "out": "Aaron Opoku",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-12T23:35:23.991Z",
         "finalChecked": true
       }
     }
