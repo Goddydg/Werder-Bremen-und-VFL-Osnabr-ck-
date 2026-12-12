@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:54:21.349Z",
+  "updatedAt": "2026-12-12T23:34:10.867Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -6678,6 +6678,298 @@
         "cards": [],
         "finalAttempts": 3
       },
+      "83264": {
+        "matchId": "83264",
+        "home": "Borussia Dortmund",
+        "away": "FC Augsburg",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker/",
+        "cards": [
+          {
+            "minute": "83′",
+            "type": "yellow",
+            "player": "Nmecha macht ein taktisches Foul gegen Rieder",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "83′",
+            "type": "yellow",
+            "player": "Felix Nmecha",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "63′",
+            "type": "yellow",
+            "player": "Nach einem Einwurf vom BVB geht es schnell. Am"
+          },
+          {
+            "minute": "63′",
+            "type": "yellow",
+            "player": "Fabian Rieder",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "58′",
+            "type": "yellow",
+            "player": "Wolf legt Nmecha an der Strafraumkante und bek",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "58′",
+            "type": "yellow",
+            "player": "Marius Wolf",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "48′",
+            "type": "yellow",
+            "player": "Nach einem Foul von Bellingham an Kade sieht d"
+          },
+          {
+            "minute": "48′",
+            "type": "yellow",
+            "player": "Jobe Bellingham",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90′",
+            "in": "Mathis Albert",
+            "out": "Maximilian Beier",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "82′",
+            "in": "Carney Chukwuemeka",
+            "out": "Fabio Silva",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "in": "Alexis Claude-Maurice",
+            "out": "Mert Kömür",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "72′",
+            "in": "Ramy Bensebaini",
+            "out": "Serhou Guirassy",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "72′",
+            "in": "Filippo Mane",
+            "out": "Waldemar Anton",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "home"
+          },
+          {
+            "minute": "69′",
+            "in": "Han-Noah Massengo",
+            "out": "Marius Wolf",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "60′",
+            "in": "Tim Schnitzer",
+            "out": "Chrislain Matsima",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+4′",
+            "in": "Michael Gregoritsch",
+            "out": "Rodrigo Ribeiro",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+4′",
+            "in": "Youngwoo Seol",
+            "out": "Hennes Behrens",
+            "crestId": "000010",
+            "team": "FC Augsburg",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-12T23:33:55.673Z",
+        "finalChecked": true
+      },
+      "83265": {
+        "matchId": "83265",
+        "home": "VfB Stuttgart",
+        "away": "1. FC Union Berlin",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/vfb-stuttgart-vs-1-fc-union-berlin/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-12T23:33:56.714Z",
+        "finalChecked": true
+      },
+      "83268": {
+        "matchId": "83268",
+        "home": "Borussia Mönchengladbach",
+        "away": "Eintracht Frankfurt",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-moenchengladbach-vs-eintracht-frankfurt/liveticker/",
+        "cards": [
+          {
+            "minute": "90+3′",
+            "type": "yellow",
+            "player": "Ansgar Knauff",
+            "crestId": "00000F",
+            "team": "Eintracht Frankfurt",
+            "teamSide": "away"
+          },
+          {
+            "minute": "90′",
+            "type": "yellow",
+            "player": "Alexander Blessin",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          },
+          {
+            "minute": "90′",
+            "type": "yellow",
+            "player": "Tim Kleindienst",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          },
+          {
+            "minute": "90′",
+            "type": "yellow",
+            "player": "Florian Neuhaus",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          },
+          {
+            "minute": "",
+            "type": "yellow",
+            "player": "Auch Bolin wird verwarnt"
+          },
+          {
+            "minute": "85′",
+            "type": "yellow",
+            "player": "Hugo Bolin",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          },
+          {
+            "minute": "83′",
+            "type": "yellow",
+            "player": "Noëll Aséko",
+            "crestId": "00000F",
+            "team": "Eintracht Frankfurt",
+            "teamSide": "away"
+          },
+          {
+            "minute": "78′",
+            "type": "yellow",
+            "player": "Lilian Brassier",
+            "crestId": "00000F",
+            "team": "Eintracht Frankfurt",
+            "teamSide": "away"
+          },
+          {
+            "minute": "50′",
+            "type": "yellow",
+            "player": "Jens Castrop",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          },
+          {
+            "minute": "43′",
+            "type": "yellow",
+            "player": "Fabio Chiarodia",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          },
+          {
+            "minute": "43′",
+            "type": "yellow",
+            "player": "Younes Ebnoutalib",
+            "crestId": "00000F",
+            "team": "Eintracht Frankfurt",
+            "teamSide": "away"
+          },
+          {
+            "minute": "41′",
+            "type": "yellow",
+            "player": "Farès Chaïbi",
+            "crestId": "00000F",
+            "team": "Eintracht Frankfurt",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "74′",
+            "in": "Ritsu Dōan",
+            "out": "Farès Chaïbi",
+            "crestId": "00000F",
+            "team": "Eintracht Frankfurt",
+            "teamSide": "away"
+          },
+          {
+            "minute": "74′",
+            "in": "Niko Iličević",
+            "out": "Raphael Onyedika",
+            "crestId": "00000F",
+            "team": "Eintracht Frankfurt",
+            "teamSide": "away"
+          },
+          {
+            "minute": "63′",
+            "in": "Hugo Bolin",
+            "out": "Franck Honorat",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          },
+          {
+            "minute": "63′",
+            "in": "Tim Kleindienst",
+            "out": "Shuto Machino",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-12T23:34:09.173Z",
+        "finalChecked": true
+      },
       "83269": {
         "matchId": "83269",
         "home": "Hamburger SV",
@@ -6802,6 +7094,115 @@
         ],
         "checkedAt": "2026-12-12T07:54:18.750Z",
         "finalChecked": true
+      },
+      "83270": {
+        "matchId": "83270",
+        "home": "1. FC Köln",
+        "away": "RB Leipzig",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/1-fc-koeln-vs-rb-leipzig/liveticker/",
+        "cards": [
+          {
+            "minute": "56′",
+            "type": "yellow",
+            "player": "Mikey Moore",
+            "crestId": "000008",
+            "team": "1. FC Köln",
+            "teamSide": "home"
+          },
+          {
+            "minute": "51′",
+            "type": "yellow",
+            "player": "Tom Krauß",
+            "crestId": "000008",
+            "team": "1. FC Köln",
+            "teamSide": "home"
+          },
+          {
+            "minute": "30′",
+            "type": "yellow",
+            "player": "Rômulo",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "89′",
+            "in": "Nilas Yacobi",
+            "out": "Tom Krauß",
+            "crestId": "000008",
+            "team": "1. FC Köln",
+            "teamSide": "home"
+          },
+          {
+            "minute": "76′",
+            "in": "Malek El Mala",
+            "out": "Saïd El Mala",
+            "crestId": "000008",
+            "team": "1. FC Köln",
+            "teamSide": "home"
+          },
+          {
+            "minute": "76′",
+            "in": "Jan Thielmann",
+            "out": "Linton Maina",
+            "crestId": "000008",
+            "team": "1. FC Köln",
+            "teamSide": "home"
+          },
+          {
+            "minute": "71′",
+            "in": "Tidiam Gomis",
+            "out": "Rômulo",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "71′",
+            "in": "Christopher Nkunku",
+            "out": "Christoph Baumgartner",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "63′",
+            "in": "Ragnar Ache",
+            "out": "Ísak Jóhannesson",
+            "crestId": "000008",
+            "team": "1. FC Köln",
+            "teamSide": "home"
+          },
+          {
+            "minute": "63′",
+            "in": "Gideon Mensah",
+            "out": "Borna Sosa",
+            "crestId": "000008",
+            "team": "1. FC Köln",
+            "teamSide": "home"
+          },
+          {
+            "minute": "63′",
+            "in": "Rocco Reitz",
+            "out": "Abdoul Koné",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-12T23:33:57.653Z",
+        "finalChecked": true
+      },
+      "83272": {
+        "matchId": "83272",
+        "home": "SC Paderborn 07",
+        "away": "SV 07 Elversberg",
+        "round": 13,
+        "cards": [],
+        "finalAttempts": 1
       }
     },
     "bl2": {
@@ -14489,6 +14890,17 @@
           }
         ],
         "checkedAt": "2026-12-04T23:07:47.828Z",
+        "finalChecked": true
+      },
+      "83743": {
+        "matchId": "83743",
+        "home": "Hertha BSC",
+        "away": "SV Darmstadt 98",
+        "round": 15,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/15/hertha-bsc-vs-sv-darmstadt-98/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-12T23:34:10.865Z",
         "finalChecked": true
       },
       "83747": {
