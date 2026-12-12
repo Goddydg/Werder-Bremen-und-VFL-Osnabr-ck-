@@ -35,13 +35,13 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 9,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
-          "points": 29,
-          "goalsFor": 32,
-          "goalsAgainst": 16,
+          "points": 30,
+          "goalsFor": 33,
+          "goalsAgainst": 17,
           "goalDifference": 16
         },
         {
@@ -53,13 +53,13 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 7,
-          "draw": 4,
+          "draw": 5,
           "lost": 3,
-          "points": 25,
-          "goalsFor": 15,
-          "goalsAgainst": 14,
+          "points": 26,
+          "goalsFor": 17,
+          "goalsAgainst": 16,
           "goalDifference": 1
         },
         {
@@ -71,13 +71,13 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 7,
-          "draw": 3,
+          "draw": 4,
           "lost": 4,
-          "points": 24,
-          "goalsFor": 29,
-          "goalsAgainst": 21,
+          "points": 25,
+          "goalsFor": 30,
+          "goalsAgainst": 22,
           "goalDifference": 8
         },
         {
@@ -101,6 +101,24 @@
         {
           "position": 6,
           "team": {
+            "id": 83,
+            "name": "DSC Arminia Bielefeld",
+            "shortName": "DSC Arminia Bielefeld",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 15,
+          "won": 5,
+          "draw": 5,
+          "lost": 5,
+          "points": 20,
+          "goalsFor": 21,
+          "goalsAgainst": 20,
+          "goalDifference": 1
+        },
+        {
+          "position": 7,
+          "team": {
             "id": 129,
             "name": "VfL Bochum",
             "shortName": "VfL Bochum",
@@ -115,24 +133,6 @@
           "goalsFor": 16,
           "goalsAgainst": 16,
           "goalDifference": 0
-        },
-        {
-          "position": 7,
-          "team": {
-            "id": 83,
-            "name": "DSC Arminia Bielefeld",
-            "shortName": "DSC Arminia Bielefeld",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 14,
-          "won": 5,
-          "draw": 4,
-          "lost": 5,
-          "points": 19,
-          "goalsFor": 19,
-          "goalsAgainst": 18,
-          "goalDifference": 1
         },
         {
           "position": 8,
