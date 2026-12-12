@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:57:52.713Z",
+  "updatedAt": "2026-12-12T07:54:21.349Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -6677,6 +6677,131 @@
         "round": 12,
         "cards": [],
         "finalAttempts": 3
+      },
+      "83269": {
+        "matchId": "83269",
+        "home": "Hamburger SV",
+        "away": "FC Schalke 04",
+        "round": 13,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/hamburger-sv-vs-fc-schalke-04/liveticker/",
+        "cards": [
+          {
+            "minute": "85′",
+            "type": "yellow",
+            "player": "Edin Džeko",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "type": "yellow",
+            "player": "Zakaria El Ouahdi",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "63′",
+            "type": "yellow",
+            "player": "Dejan Ljubičić",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "31′",
+            "type": "yellow",
+            "player": "Nicolás Capaldo",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "31′",
+            "type": "yellow",
+            "player": "Martin Adeline",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "84′",
+            "in": "Albert Sambi Lokonga",
+            "out": "Sebastiaan Bornauw",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "84′",
+            "in": "Jannes von Diczelski",
+            "out": "Alexander Røssing-Lelesiit",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "81′",
+            "in": "Adrian Gantenbein",
+            "out": "Robin Gosens",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Edin Džeko",
+            "out": "Moussa Sylla",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Timo Becker",
+            "out": "Dejan Ljubičić",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Janik Bachmann",
+            "out": "Kenan Karaman",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "65′",
+            "in": "Junior Adamu",
+            "out": "Hee Chan Hwang",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "away"
+          },
+          {
+            "minute": "65′",
+            "in": "Patson Daka",
+            "out": "Martin Adeline",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "in": "Terem Moffi",
+            "out": "Otto Stange",
+            "crestId": "00000C",
+            "team": "Hamburger SV",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-12T07:54:18.750Z",
+        "finalChecked": true
       }
     },
     "bl2": {
@@ -14364,6 +14489,150 @@
           }
         ],
         "checkedAt": "2026-12-04T23:07:47.828Z",
+        "finalChecked": true
+      },
+      "83747": {
+        "matchId": "83747",
+        "home": "DSC Arminia Bielefeld",
+        "away": "1. FC Kaiserslautern",
+        "round": 15,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/15/dsc-arminia-bielefeld-vs-1-fc-kaiserslautern/liveticker/",
+        "cards": [
+          {
+            "minute": "54′",
+            "type": "yellow",
+            "player": "Maximilian Bauer",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "28′",
+            "type": "yellow",
+            "player": "Ibrahim Kanaté",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "24′",
+            "type": "yellow",
+            "player": "Naatan Skyttä",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "22′",
+            "type": "yellow",
+            "player": "Paul Joly",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "22′",
+            "type": "yellow",
+            "player": "Marius Wörl",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "8′",
+            "type": "yellow",
+            "player": "Monju Momuluh",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90′",
+            "in": "Joel Felix",
+            "out": "Joel Grodowski",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "85′",
+            "in": "Miloš Luković",
+            "out": "Fabian Kunze",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Marlon Ritter",
+            "out": "Naatan Skyttä",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Ivan Prtajin",
+            "out": "Mário Sauer",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "66′",
+            "in": "Erencan Yardımcı",
+            "out": "Maxwell Gyamfi",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "65′",
+            "in": "Marvin Mehlem",
+            "out": "Leon Jensen",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "in": "Leon Schneider",
+            "out": "Marius Wörl",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+5′",
+            "in": "Kelven Frees",
+            "out": "Jan Elvedi",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+5′",
+            "in": "David Min",
+            "out": "Monju Momuluh",
+            "crestId": "000015",
+            "team": "DSC Arminia Bielefeld",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-12T07:54:20.314Z",
+        "finalChecked": true
+      },
+      "83748": {
+        "matchId": "83748",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "round": 15,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/15/1-fc-magdeburg-vs-1-fc-nuernberg/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-12T07:54:21.348Z",
         "finalChecked": true
       }
     }
