@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:59:06.267Z",
+  "updatedAt": "2026-12-14T02:00:25.775Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -6955,7 +6955,7 @@
         "away": "SC Freiburg",
         "round": 13,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       },
       "83268": {
         "matchId": "83268",
@@ -15151,7 +15151,7 @@
         "away": "1. FC Heidenheim 1846",
         "round": 15,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       },
       "83745": {
         "matchId": "83745",
