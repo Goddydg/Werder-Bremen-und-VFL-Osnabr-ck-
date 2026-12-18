@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:06:21.197Z",
+  "updatedAt": "2026-12-18T21:12:34.427Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7455,6 +7455,14 @@
         "cards": [],
         "subs": [
           {
+            "minute": "81′",
+            "in": "Bara Sapoko Ndiaye",
+            "out": "Lennart Karl",
+            "crestId": "00000G",
+            "team": "FC Bayern München",
+            "teamSide": "home"
+          },
+          {
             "minute": "75′",
             "in": "Noah Codjo-Evora",
             "out": "Serge Gnabry",
@@ -7471,7 +7479,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-18T21:06:21.002Z"
+        "checkedAt": "2026-12-18T21:12:34.238Z"
       }
     },
     "bl2": {
