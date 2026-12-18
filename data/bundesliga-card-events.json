@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:17:47.420Z",
+  "updatedAt": "2026-12-18T21:22:59.232Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7503,7 +7503,8 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-18T21:17:47.224Z"
+        "checkedAt": "2026-12-18T21:22:59.039Z",
+        "finalChecked": true
       }
     },
     "bl2": {
