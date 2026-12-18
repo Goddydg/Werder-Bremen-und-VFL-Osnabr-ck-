@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:12:34.427Z",
+  "updatedAt": "2026-12-18T21:16:43.837Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7455,6 +7455,22 @@
         "cards": [],
         "subs": [
           {
+            "minute": "86′",
+            "in": "Chuki",
+            "out": "Eren Dinkçi",
+            "crestId": "00000E",
+            "team": "SV Werder Bremen",
+            "teamSide": "away"
+          },
+          {
+            "minute": "85′",
+            "in": "Hiroki Ito",
+            "out": "Alphonso Davies",
+            "crestId": "00000G",
+            "team": "FC Bayern München",
+            "teamSide": "home"
+          },
+          {
             "minute": "81′",
             "in": "Bara Sapoko Ndiaye",
             "out": "Lennart Karl",
@@ -7479,7 +7495,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-18T21:12:34.238Z"
+        "checkedAt": "2026-12-18T21:16:43.642Z"
       }
     },
     "bl2": {
