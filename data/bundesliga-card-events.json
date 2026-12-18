@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:00:25.775Z",
+  "updatedAt": "2026-12-18T20:44:34.758Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7445,6 +7445,16 @@
         "round": 13,
         "cards": [],
         "finalAttempts": 3
+      },
+      "83273": {
+        "matchId": "83273",
+        "home": "FC Bayern München",
+        "away": "SV Werder Bremen",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-bayern-muenchen-vs-sv-werder-bremen/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-18T20:44:26.123Z"
       }
     },
     "bl2": {
@@ -15755,6 +15765,248 @@
           }
         ],
         "checkedAt": "2026-12-14T01:57:46.495Z",
+        "finalChecked": true
+      },
+      "83760": {
+        "matchId": "83760",
+        "home": "1. FC Nürnberg",
+        "away": "VfL Osnabrück",
+        "round": 16,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/1-fc-nuernberg-vs-vfl-osnabrueck/liveticker/",
+        "cards": [
+          {
+            "minute": "90+6′",
+            "type": "yellow",
+            "player": "Niklas Wiemann",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "31′",
+            "type": "yellow",
+            "player": "Adrian Beck",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90′",
+            "in": "Theo Janotta",
+            "out": "Leon Opitz",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "82′",
+            "in": "Jonathan Wensing",
+            "out": "Ismail Badjie",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "78′",
+            "in": "Finn Becker",
+            "out": "Rafael Lubach",
+            "crestId": "000005",
+            "team": "1. FC Nürnberg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "78′",
+            "in": "Kristian Mandić",
+            "out": "Mikayil Faye",
+            "crestId": "000005",
+            "team": "1. FC Nürnberg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "68′",
+            "in": "Leonhard Münst",
+            "out": "Leon Flach",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "68′",
+            "in": "Bernd Riesselmann",
+            "out": "Robin Meißner",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "67′",
+            "in": "Konrad Faber",
+            "out": "Patrick Kammerbauer",
+            "crestId": "000014",
+            "team": "VfL Osnabrück",
+            "teamSide": "away"
+          },
+          {
+            "minute": "67′",
+            "in": "Javier Fernández",
+            "out": "Marc Kornwachs Barjuan",
+            "crestId": "000005",
+            "team": "1. FC Nürnberg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "67′",
+            "in": "Piet Scobel",
+            "out": "Sigurd Haugen",
+            "crestId": "000005",
+            "team": "1. FC Nürnberg",
+            "teamSide": "home"
+          },
+          {
+            "minute": "59′",
+            "in": "William Bøving",
+            "out": "Rayan Ghrieb",
+            "crestId": "000005",
+            "team": "1. FC Nürnberg",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-18T20:44:27.412Z",
+        "finalChecked": true
+      },
+      "83766": {
+        "matchId": "83766",
+        "home": "Energie Cottbus",
+        "away": "Holstein Kiel",
+        "round": 16,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/fc-energie-cottbus-vs-holstein-kiel/liveticker/",
+        "cards": [
+          {
+            "minute": "86′",
+            "type": "yellow",
+            "player": "Timon Weiner",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "46′",
+            "type": "yellow",
+            "player": "Leonardo Bittencourt",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "28′",
+            "type": "yellow",
+            "player": "King Manu",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "21′",
+            "type": "yellow",
+            "player": "Kasper Davidsen",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "17′",
+            "type": "yellow",
+            "player": "Leon Parduzi",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "88′",
+            "in": "Faride Alidou",
+            "out": "Lasse Rosenboom",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "80′",
+            "in": "Fabian Balg",
+            "out": "Jannis Boziaris",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "79′",
+            "in": "Giorgi Kvilitaia",
+            "out": "Phil Harres",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "75′",
+            "in": "Andu Kelati",
+            "out": "Gyan de Regt",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "68′",
+            "in": "Fousseny Doumbia",
+            "out": "Henry Rorig",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "68′",
+            "in": "Ryan Malone",
+            "out": "Tim Campulka",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "68′",
+            "in": "Dominik Pelivan",
+            "out": "Leonardo Bittencourt",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+3′",
+            "in": "Ikem Ugoh",
+            "out": "Kasper Davidsen",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+3′",
+            "in": "Niko Takahashi",
+            "out": "Leon Parduzi",
+            "crestId": "000N5P",
+            "team": "Holstein Kiel",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+3′",
+            "in": "Moritz Hannemann",
+            "out": "Christian Kinsombi",
+            "crestId": "00000O",
+            "team": "Energie Cottbus",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-18T20:44:34.757Z",
         "finalChecked": true
       }
     }
