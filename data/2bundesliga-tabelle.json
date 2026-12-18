@@ -65,6 +65,24 @@
         {
           "position": 4,
           "team": {
+            "id": 79,
+            "name": "1. FC Nürnberg",
+            "shortName": "1. FC Nürnberg",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 16,
+          "won": 7,
+          "draw": 5,
+          "lost": 4,
+          "points": 26,
+          "goalsFor": 32,
+          "goalsAgainst": 24,
+          "goalDifference": 8
+        },
+        {
+          "position": 5,
+          "team": {
             "id": 76,
             "name": "1. FC Kaiserslautern",
             "shortName": "1. FC Kaiserslautern",
@@ -79,24 +97,6 @@
           "goalsFor": 17,
           "goalsAgainst": 16,
           "goalDifference": 1
-        },
-        {
-          "position": 5,
-          "team": {
-            "id": 79,
-            "name": "1. FC Nürnberg",
-            "shortName": "1. FC Nürnberg",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 15,
-          "won": 7,
-          "draw": 4,
-          "lost": 4,
-          "points": 25,
-          "goalsFor": 30,
-          "goalsAgainst": 22,
-          "goalDifference": 8
         },
         {
           "position": 6,
@@ -233,17 +233,35 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "won": 4,
           "draw": 5,
-          "lost": 6,
+          "lost": 7,
           "points": 17,
           "goalsFor": 19,
-          "goalsAgainst": 17,
-          "goalDifference": 2
+          "goalsAgainst": 18,
+          "goalDifference": 1
         },
         {
           "position": 14,
+          "team": {
+            "id": 93,
+            "name": "Energie Cottbus",
+            "shortName": "Energie Cottbus",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 16,
+          "won": 4,
+          "draw": 5,
+          "lost": 7,
+          "points": 17,
+          "goalsFor": 22,
+          "goalsAgainst": 30,
+          "goalDifference": -8
+        },
+        {
+          "position": 15,
           "team": {
             "id": 118,
             "name": "SV Darmstadt 98",
@@ -261,24 +279,6 @@
           "goalDifference": -11
         },
         {
-          "position": 15,
-          "team": {
-            "id": 93,
-            "name": "Energie Cottbus",
-            "shortName": "Energie Cottbus",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 15,
-          "won": 3,
-          "draw": 5,
-          "lost": 7,
-          "points": 14,
-          "goalsFor": 21,
-          "goalsAgainst": 30,
-          "goalDifference": -9
-        },
-        {
           "position": 16,
           "team": {
             "id": 36,
@@ -287,13 +287,13 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "won": 3,
-          "draw": 4,
+          "draw": 5,
           "lost": 8,
-          "points": 13,
-          "goalsFor": 15,
-          "goalsAgainst": 21,
+          "points": 14,
+          "goalsFor": 17,
+          "goalsAgainst": 23,
           "goalDifference": -6
         },
         {
