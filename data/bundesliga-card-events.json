@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:01:09.585Z",
+  "updatedAt": "2026-12-18T21:06:21.197Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7455,6 +7455,14 @@
         "cards": [],
         "subs": [
           {
+            "minute": "75′",
+            "in": "Noah Codjo-Evora",
+            "out": "Serge Gnabry",
+            "crestId": "00000G",
+            "team": "FC Bayern München",
+            "teamSide": "home"
+          },
+          {
             "minute": "68′",
             "in": "Paul Erevbenagie",
             "out": "Justin Njinmah",
@@ -7463,7 +7471,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-18T21:01:09.393Z"
+        "checkedAt": "2026-12-18T21:06:21.002Z"
       }
     },
     "bl2": {
