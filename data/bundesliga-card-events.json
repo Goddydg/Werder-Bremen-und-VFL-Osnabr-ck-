@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:16:43.837Z",
+  "updatedAt": "2026-12-18T21:17:47.420Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7456,6 +7456,14 @@
         "subs": [
           {
             "minute": "86′",
+            "in": "Felix Agu",
+            "out": "Arthur",
+            "crestId": "00000E",
+            "team": "SV Werder Bremen",
+            "teamSide": "away"
+          },
+          {
+            "minute": "86′",
             "in": "Chuki",
             "out": "Eren Dinkçi",
             "crestId": "00000E",
@@ -7495,7 +7503,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-18T21:16:43.642Z"
+        "checkedAt": "2026-12-18T21:17:47.224Z"
       }
     },
     "bl2": {
