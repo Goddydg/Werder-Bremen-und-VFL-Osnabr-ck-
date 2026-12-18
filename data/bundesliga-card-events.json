@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:44:34.758Z",
+  "updatedAt": "2026-12-18T21:00:06.101Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7453,8 +7453,17 @@
         "round": 14,
         "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-bayern-muenchen-vs-sv-werder-bremen/liveticker/",
         "cards": [],
-        "subs": [],
-        "checkedAt": "2026-12-18T20:44:26.123Z"
+        "subs": [
+          {
+            "minute": "67′",
+            "in": "Paul Erevbenagie",
+            "out": "Justin Njinmah",
+            "crestId": "00000E",
+            "team": "SV Werder Bremen",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-18T21:00:05.852Z"
       }
     },
     "bl2": {
