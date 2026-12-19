@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:25:12.404Z",
+  "updatedAt": "2026-12-19T21:27:51.697Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -16664,6 +16664,14 @@
         ],
         "checkedAt": "2026-12-18T20:44:27.412Z",
         "finalChecked": true
+      },
+      "83762": {
+        "matchId": "83762",
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "round": 16,
+        "cards": [],
+        "finalAttempts": 1
       },
       "83765": {
         "matchId": "83765",
