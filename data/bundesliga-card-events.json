@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:22:05.375Z",
+  "updatedAt": "2026-12-19T19:25:12.404Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7625,7 +7625,8 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-19T19:22:05.251Z"
+        "checkedAt": "2026-12-19T19:25:12.279Z",
+        "finalChecked": true
       },
       "83275": {
         "matchId": "83275",
