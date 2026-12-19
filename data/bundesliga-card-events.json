@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:06:12.214Z",
+  "updatedAt": "2026-12-19T19:07:25.532Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7533,10 +7533,51 @@
             "minute": "",
             "type": "red",
             "player": "Überprüfung Tätlichkeit"
+          },
+          {
+            "minute": "67′",
+            "type": "yellow",
+            "player": "David Raum",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "type": "yellow",
+            "player": "Julian Ryerson",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
           }
         ],
-        "subs": [],
-        "checkedAt": "2026-12-19T19:06:09.581Z"
+        "subs": [
+          {
+            "minute": "75′",
+            "in": "Konstantinos Karetsas",
+            "out": "Carney Chukwuemeka",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "72′",
+            "in": "Rocco Reitz",
+            "out": "Ezechiel Banzuzi",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "62′",
+            "in": "Mathis Albert",
+            "out": "Serhou Guirassy",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-19T19:07:23.971Z"
       },
       "83275": {
         "matchId": "83275",
@@ -7903,7 +7944,7 @@
         "away": "Hamburger SV",
         "round": 14,
         "cards": [],
-        "finalAttempts": 1
+        "finalAttempts": 2
       }
     },
     "bl2": {
@@ -16573,6 +16614,115 @@
           }
         ],
         "checkedAt": "2026-12-18T20:44:27.412Z",
+        "finalChecked": true
+      },
+      "83765": {
+        "matchId": "83765",
+        "home": "Karlsruher SC",
+        "away": "Dynamo Dresden",
+        "round": 16,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/karlsruher-sc-vs-sg-dynamo-dresden/liveticker/",
+        "cards": [
+          {
+            "minute": "89′",
+            "type": "yellow",
+            "player": "Rafael Pinto Pedrosa",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "home"
+          },
+          {
+            "minute": "83′",
+            "type": "yellow",
+            "player": "Jason Ponente-Ramirez",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "home"
+          },
+          {
+            "minute": "73′",
+            "type": "yellow",
+            "player": "Santeri Väänänen",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "home"
+          },
+          {
+            "minute": "71′",
+            "type": "yellow",
+            "player": "Ahmet Muhamedbegović",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "84′",
+            "in": "Aaron Riedel",
+            "out": "Simon Straudi",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Jakob Lemmer",
+            "out": "Patrice Čović",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "75′",
+            "in": "Kaan İnanoğlu",
+            "out": "Ben Bobzien",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "in": "Ahmet Muhamedbegović",
+            "out": "Niklas Hauptmann",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "69′",
+            "in": "Christoph Daferner",
+            "out": "Vincent Vermeij",
+            "crestId": "00000N",
+            "team": "Dynamo Dresden",
+            "teamSide": "away"
+          },
+          {
+            "minute": "58′",
+            "in": "Noel Eichinger",
+            "out": "Viktor Bergh",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "home"
+          },
+          {
+            "minute": "58′",
+            "in": "Jason Ponente-Ramirez",
+            "out": "Danyal Zor",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "home"
+          },
+          {
+            "minute": "57′",
+            "in": "Héliton",
+            "out": "Paul Scholl",
+            "crestId": "00000T",
+            "team": "Karlsruher SC",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-19T19:07:25.529Z",
         "finalChecked": true
       },
       "83766": {
