@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:08:37.321Z",
+  "updatedAt": "2026-12-19T19:11:44.338Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7549,6 +7549,14 @@
             "crestId": "000007",
             "team": "Borussia Dortmund",
             "teamSide": "away"
+          },
+          {
+            "minute": "79′",
+            "type": "yellow-red",
+            "player": "Julian Ryerson",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
           }
         ],
         "subs": [
@@ -7577,7 +7585,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-19T19:08:36.840Z"
+        "checkedAt": "2026-12-19T19:11:44.212Z"
       },
       "83275": {
         "matchId": "83275",
