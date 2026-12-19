@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:07:25.532Z",
+  "updatedAt": "2026-12-19T19:08:37.321Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7577,7 +7577,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-19T19:07:23.971Z"
+        "checkedAt": "2026-12-19T19:08:36.840Z"
       },
       "83275": {
         "matchId": "83275",
@@ -7944,7 +7944,7 @@
         "away": "Hamburger SV",
         "round": 14,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       }
     },
     "bl2": {
