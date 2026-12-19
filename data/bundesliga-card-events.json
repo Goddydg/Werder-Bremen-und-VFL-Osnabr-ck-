@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:11:44.338Z",
+  "updatedAt": "2026-12-19T19:15:53.026Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7561,6 +7561,46 @@
         ],
         "subs": [
           {
+            "minute": "84′",
+            "in": "Maxime Estève",
+            "out": "Castello Lukeba",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "84′",
+            "in": "Rômulo",
+            "out": "Christopher Nkunku",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "84′",
+            "in": "Tidiam Gomis",
+            "out": "Antonio Nusa",
+            "crestId": "000017",
+            "team": "RB Leipzig",
+            "teamSide": "home"
+          },
+          {
+            "minute": "84′",
+            "in": "Marcel Sabitzer",
+            "out": "Maximilian Beier",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
+            "minute": "84′",
+            "in": "Jan-Luca Riedl",
+            "out": "Fabio Silva",
+            "crestId": "000007",
+            "team": "Borussia Dortmund",
+            "teamSide": "away"
+          },
+          {
             "minute": "75′",
             "in": "Konstantinos Karetsas",
             "out": "Carney Chukwuemeka",
@@ -7585,7 +7625,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-19T19:11:44.212Z"
+        "checkedAt": "2026-12-19T19:15:52.903Z"
       },
       "83275": {
         "matchId": "83275",
