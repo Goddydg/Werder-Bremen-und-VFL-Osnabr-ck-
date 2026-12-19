@@ -35,14 +35,14 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
-          "won": 9,
+          "playedGames": 16,
+          "won": 10,
           "draw": 3,
           "lost": 3,
-          "points": 30,
-          "goalsFor": 33,
-          "goalsAgainst": 17,
-          "goalDifference": 16
+          "points": 33,
+          "goalsFor": 36,
+          "goalsAgainst": 19,
+          "goalDifference": 17
         },
         {
           "position": 3,
@@ -107,14 +107,14 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "won": 7,
           "draw": 2,
-          "lost": 6,
+          "lost": 7,
           "points": 23,
-          "goalsFor": 20,
-          "goalsAgainst": 18,
-          "goalDifference": 2
+          "goalsFor": 22,
+          "goalsAgainst": 21,
+          "goalDifference": 1
         },
         {
           "position": 7,
