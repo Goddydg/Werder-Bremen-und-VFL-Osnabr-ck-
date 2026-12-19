@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:27:51.697Z",
+  "updatedAt": "2026-12-19T22:02:24.777Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -16671,7 +16671,7 @@
         "away": "1. FC Magdeburg",
         "round": 16,
         "cards": [],
-        "finalAttempts": 1
+        "finalAttempts": 2
       },
       "83765": {
         "matchId": "83765",
