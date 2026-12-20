@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:10:13.495Z",
+  "updatedAt": "2026-12-20T23:19:41.033Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8166,9 +8166,33 @@
             "crestId": "000004",
             "team": "Borussia Mönchengladbach",
             "teamSide": "away"
+          },
+          {
+            "minute": "90+2′",
+            "type": "yellow",
+            "player": "Mertcan Ayhan",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
           }
         ],
         "subs": [
+          {
+            "minute": "90+3′",
+            "in": "David Herold",
+            "out": "Jens Castrop",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "away"
+          },
+          {
+            "minute": "82′",
+            "in": "Adil Aouchiche",
+            "out": "Hee Chan Hwang",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
           {
             "minute": "81′",
             "in": "Isac Lidberg",
@@ -8234,7 +8258,8 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-20T20:10:13.380Z"
+        "checkedAt": "2026-12-20T23:19:40.900Z",
+        "finalChecked": true
       },
       "83281": {
         "matchId": "83281",
