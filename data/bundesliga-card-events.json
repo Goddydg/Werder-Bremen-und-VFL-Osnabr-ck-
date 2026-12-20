@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:37:30.721Z",
+  "updatedAt": "2026-12-20T17:42:40.554Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8009,6 +8009,14 @@
             "crestId": "000002",
             "team": "TSG Hoffenheim",
             "teamSide": "away"
+          },
+          {
+            "minute": "52′",
+            "type": "yellow",
+            "player": "Zeno van den Bosch",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "home"
           }
         ],
         "subs": [
@@ -8037,7 +8045,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T17:37:30.608Z"
+        "checkedAt": "2026-12-20T17:42:40.437Z"
       },
       "83281": {
         "matchId": "83281",
