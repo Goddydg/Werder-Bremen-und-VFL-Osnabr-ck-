@@ -89,14 +89,14 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "won": 7,
           "draw": 5,
-          "lost": 3,
+          "lost": 4,
           "points": 26,
-          "goalsFor": 17,
-          "goalsAgainst": 16,
-          "goalDifference": 1
+          "goalsFor": 18,
+          "goalsAgainst": 19,
+          "goalDifference": -1
         },
         {
           "position": 6,
@@ -137,6 +137,42 @@
         {
           "position": 8,
           "team": {
+            "id": 199,
+            "name": "1. FC Heidenheim 1846",
+            "shortName": "1. FC Heidenheim 1846",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "points": 22,
+          "goalsFor": 29,
+          "goalsAgainst": 32,
+          "goalDifference": -3
+        },
+        {
+          "position": 9,
+          "team": {
+            "id": 55,
+            "name": "Hannover 96",
+            "shortName": "Hannover 96",
+            "tla": "",
+            "crest": ""
+          },
+          "playedGames": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "points": 22,
+          "goalsFor": 21,
+          "goalsAgainst": 27,
+          "goalDifference": -6
+        },
+        {
+          "position": 10,
+          "team": {
             "id": 83,
             "name": "DSC Arminia Bielefeld",
             "shortName": "DSC Arminia Bielefeld",
@@ -153,25 +189,7 @@
           "goalDifference": 1
         },
         {
-          "position": 9,
-          "team": {
-            "id": 199,
-            "name": "1. FC Heidenheim 1846",
-            "shortName": "1. FC Heidenheim 1846",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 15,
-          "won": 5,
-          "draw": 4,
-          "lost": 6,
-          "points": 19,
-          "goalsFor": 26,
-          "goalsAgainst": 30,
-          "goalDifference": -4
-        },
-        {
-          "position": 10,
+          "position": 11,
           "team": {
             "id": 98,
             "name": "FC St. Pauli",
@@ -189,25 +207,25 @@
           "goalDifference": -4
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
-            "id": 55,
-            "name": "Hannover 96",
-            "shortName": "Hannover 96",
+            "id": 118,
+            "name": "SV Darmstadt 98",
+            "shortName": "SV Darmstadt 98",
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "won": 5,
           "draw": 4,
-          "lost": 6,
+          "lost": 7,
           "points": 19,
-          "goalsFor": 18,
-          "goalsAgainst": 26,
-          "goalDifference": -8
+          "goalsFor": 16,
+          "goalsAgainst": 25,
+          "goalDifference": -9
         },
         {
-          "position": 12,
+          "position": 13,
           "team": {
             "id": 74,
             "name": "Eintracht Braunschweig",
@@ -215,17 +233,17 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "won": 5,
           "draw": 3,
-          "lost": 7,
+          "lost": 8,
           "points": 18,
-          "goalsFor": 23,
-          "goalsAgainst": 23,
-          "goalDifference": 0
+          "goalsFor": 25,
+          "goalsAgainst": 26,
+          "goalDifference": -1
         },
         {
-          "position": 13,
+          "position": 14,
           "team": {
             "id": 104,
             "name": "Holstein Kiel",
@@ -243,7 +261,7 @@
           "goalDifference": 1
         },
         {
-          "position": 14,
+          "position": 15,
           "team": {
             "id": 93,
             "name": "Energie Cottbus",
@@ -259,24 +277,6 @@
           "goalsFor": 22,
           "goalsAgainst": 30,
           "goalDifference": -8
-        },
-        {
-          "position": 15,
-          "team": {
-            "id": 118,
-            "name": "SV Darmstadt 98",
-            "shortName": "SV Darmstadt 98",
-            "tla": "",
-            "crest": ""
-          },
-          "playedGames": 15,
-          "won": 4,
-          "draw": 4,
-          "lost": 7,
-          "points": 16,
-          "goalsFor": 14,
-          "goalsAgainst": 25,
-          "goalDifference": -11
         },
         {
           "position": 16,
@@ -305,14 +305,14 @@
             "tla": "",
             "crest": ""
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "won": 3,
           "draw": 4,
-          "lost": 8,
+          "lost": 9,
           "points": 13,
           "goalsFor": 16,
-          "goalsAgainst": 26,
-          "goalDifference": -10
+          "goalsAgainst": 28,
+          "goalDifference": -12
         },
         {
           "position": 18,
