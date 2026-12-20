@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:24:05.087Z",
+  "updatedAt": "2026-12-20T18:30:11.899Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8135,6 +8135,16 @@
         ],
         "checkedAt": "2026-12-20T18:24:04.973Z",
         "finalChecked": true
+      },
+      "83280": {
+        "matchId": "83280",
+        "home": "FC Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-schalke-04-vs-borussia-moenchengladbach/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-20T18:30:11.784Z"
       },
       "83281": {
         "matchId": "83281",
