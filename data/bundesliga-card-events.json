@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:59:12.355Z",
+  "updatedAt": "2026-12-20T18:02:19.069Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8045,6 +8045,38 @@
         ],
         "subs": [
           {
+            "minute": "72′",
+            "in": "Janik Haberer",
+            "out": "Christopher Trimmel",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "home"
+          },
+          {
+            "minute": "72′",
+            "in": "Natnael Abraha",
+            "out": "Bambasé Conté",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "away"
+          },
+          {
+            "minute": "71′",
+            "in": "Andrej Kramarić",
+            "out": "Fisnik Asllani",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "away"
+          },
+          {
+            "minute": "71′",
+            "in": "Tim Lemperle",
+            "out": "Adam Hložek",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "away"
+          },
+          {
             "minute": "45+3′",
             "in": "András Schäfer",
             "out": "Aljoscha Kemlein",
@@ -8069,7 +8101,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T17:59:12.237Z"
+        "checkedAt": "2026-12-20T18:02:18.952Z"
       },
       "83281": {
         "matchId": "83281",
