@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:54:00.860Z",
+  "updatedAt": "2026-12-20T17:55:04.207Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8025,6 +8025,14 @@
             "crestId": "00000V",
             "team": "1. FC Union Berlin",
             "teamSide": "home"
+          },
+          {
+            "minute": "64′",
+            "type": "yellow",
+            "player": "András Schäfer",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "home"
           }
         ],
         "subs": [
@@ -8053,7 +8061,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T17:54:00.746Z"
+        "checkedAt": "2026-12-20T17:55:04.088Z"
       },
       "83281": {
         "matchId": "83281",
