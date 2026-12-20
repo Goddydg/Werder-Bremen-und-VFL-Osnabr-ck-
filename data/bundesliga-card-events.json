@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:45:25.996Z",
+  "updatedAt": "2026-12-20T19:59:52.338Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8170,6 +8170,30 @@
         ],
         "subs": [
           {
+            "minute": "70′",
+            "in": "Timo Becker",
+            "out": "Dejan Ljubičić",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "70′",
+            "in": "Junior Adamu",
+            "out": "Moussa Sylla",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
+            "minute": "70′",
+            "in": "Janik Bachmann",
+            "out": "Satoshi Tanaka",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
             "minute": "45+2′",
             "in": "Hugo Bolin",
             "out": "Florian Neuhaus",
@@ -8194,7 +8218,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-20T19:45:25.882Z"
+        "checkedAt": "2026-12-20T19:59:52.224Z"
       },
       "83281": {
         "matchId": "83281",
