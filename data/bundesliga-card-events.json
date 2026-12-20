@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:28:28.638Z",
+  "updatedAt": "2026-12-20T16:30:32.785Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7994,6 +7994,16 @@
         ],
         "checkedAt": "2026-12-19T19:05:57.017Z",
         "finalChecked": true
+      },
+      "83279": {
+        "matchId": "83279",
+        "home": "1. FC Union Berlin",
+        "away": "TSG Hoffenheim",
+        "round": 14,
+        "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/1-fc-union-berlin-vs-tsg-hoffenheim/liveticker/",
+        "cards": [],
+        "subs": [],
+        "checkedAt": "2026-12-20T16:30:32.671Z"
       },
       "83281": {
         "matchId": "83281",
