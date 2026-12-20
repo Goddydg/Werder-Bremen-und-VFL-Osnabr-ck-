@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:34:05.119Z",
+  "updatedAt": "2026-12-20T19:45:25.996Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8158,6 +8158,14 @@
             "crestId": "000009",
             "team": "FC Schalke 04",
             "teamSide": "home"
+          },
+          {
+            "minute": "56′",
+            "type": "yellow",
+            "player": "Zento Uno",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "away"
           }
         ],
         "subs": [
@@ -8186,7 +8194,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-20T19:34:05.006Z"
+        "checkedAt": "2026-12-20T19:45:25.882Z"
       },
       "83281": {
         "matchId": "83281",
