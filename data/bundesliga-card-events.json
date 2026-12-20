@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:30:11.899Z",
+  "updatedAt": "2026-12-20T18:48:44.538Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8142,9 +8142,18 @@
         "away": "Borussia Mönchengladbach",
         "round": 14,
         "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-schalke-04-vs-borussia-moenchengladbach/liveticker/",
-        "cards": [],
+        "cards": [
+          {
+            "minute": "17′",
+            "type": "yellow",
+            "player": "Florian Neuhaus",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "away"
+          }
+        ],
         "subs": [],
-        "checkedAt": "2026-12-20T18:30:11.784Z"
+        "checkedAt": "2026-12-20T18:48:44.426Z"
       },
       "83281": {
         "matchId": "83281",
