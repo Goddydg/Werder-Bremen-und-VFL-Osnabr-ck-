@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:05:27.102Z",
+  "updatedAt": "2026-12-20T18:08:34.520Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8053,6 +8053,14 @@
         ],
         "subs": [
           {
+            "minute": "78′",
+            "in": "Valentin Lässig",
+            "out": "Patrick Wimmer",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "away"
+          },
+          {
             "minute": "72′",
             "in": "Andrej Kramarić",
             "out": "Fisnik Asllani",
@@ -8109,7 +8117,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T18:05:26.988Z"
+        "checkedAt": "2026-12-20T18:08:34.404Z"
       },
       "83281": {
         "matchId": "83281",
