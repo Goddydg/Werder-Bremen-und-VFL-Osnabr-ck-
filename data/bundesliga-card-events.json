@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:04:11.681Z",
+  "updatedAt": "2026-12-20T19:33:01.767Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8160,8 +8160,25 @@
             "teamSide": "home"
           }
         ],
-        "subs": [],
-        "checkedAt": "2026-12-20T19:04:11.569Z"
+        "subs": [
+          {
+            "minute": "45+2′",
+            "in": "Robin Hack",
+            "out": "Franck Honorat",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+2′",
+            "in": "Jan Leszczyński",
+            "out": "Kō Itakura",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-20T19:33:01.652Z"
       },
       "83281": {
         "matchId": "83281",
