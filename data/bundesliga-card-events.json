@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:09:53.351Z",
+  "updatedAt": "2026-12-20T16:26:06.551Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7736,6 +7736,14 @@
         ],
         "checkedAt": "2026-12-19T19:05:55.052Z",
         "finalChecked": true
+      },
+      "83276": {
+        "matchId": "83276",
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "round": 14,
+        "cards": [],
+        "finalAttempts": 1
       },
       "83277": {
         "matchId": "83277",
