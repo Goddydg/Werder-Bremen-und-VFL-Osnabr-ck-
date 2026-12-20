@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:48:44.538Z",
+  "updatedAt": "2026-12-20T19:04:11.681Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8150,10 +8150,18 @@
             "crestId": "000004",
             "team": "Borussia Mönchengladbach",
             "teamSide": "away"
+          },
+          {
+            "minute": "33′",
+            "type": "yellow",
+            "player": "Adrian Gantenbein",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
           }
         ],
         "subs": [],
-        "checkedAt": "2026-12-20T18:48:44.426Z"
+        "checkedAt": "2026-12-20T19:04:11.569Z"
       },
       "83281": {
         "matchId": "83281",
