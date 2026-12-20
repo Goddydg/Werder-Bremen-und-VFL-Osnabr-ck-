@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:03:35.123Z",
+  "updatedAt": "2026-12-20T16:09:53.351Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -16554,6 +16554,373 @@
           }
         ],
         "checkedAt": "2026-12-19T19:06:12.209Z",
+        "finalChecked": true
+      },
+      "83755": {
+        "matchId": "83755",
+        "home": "1. FC Heidenheim 1846",
+        "away": "Eintracht Braunschweig",
+        "round": 16,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/1-fc-heidenheim-1846-vs-eintracht-braunschweig/liveticker/",
+        "cards": [
+          {
+            "minute": "54′",
+            "type": "yellow",
+            "player": "Jan Schöppner",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          },
+          {
+            "minute": "50′",
+            "type": "yellow",
+            "player": "Budu Zivzivadze",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          },
+          {
+            "minute": "31′",
+            "type": "yellow",
+            "player": "Tim Siersleben",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          },
+          {
+            "minute": "10′",
+            "type": "yellow",
+            "player": "Maximilian Entrup",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "90+1′",
+            "in": "Torben Leis",
+            "out": "Budu Zivzivadze",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          },
+          {
+            "minute": "90+1′",
+            "in": "Tim Radöhl",
+            "out": "Tim Siersleben",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          },
+          {
+            "minute": "90′",
+            "in": "Damjan Kovacevic",
+            "out": "Robin Heußer",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "90′",
+            "in": "Marvin Awuah",
+            "out": "Maximilian Entrup",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "85′",
+            "in": "Leart Paçarada",
+            "out": "Paul Hennrich",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          },
+          {
+            "minute": "74′",
+            "in": "Sirlord Conteh",
+            "out": "Marcel Costly",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          },
+          {
+            "minute": "74′",
+            "in": "Isidoros Koutsidis",
+            "out": "Jovan Mijatović",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "74′",
+            "in": "Fabio Di Michele Sanchez",
+            "out": "Samuele Di Benedetto",
+            "crestId": "00000X",
+            "team": "Eintracht Braunschweig",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+6′",
+            "in": "Mathias Honsak",
+            "out": "Alessandro Vogt",
+            "crestId": "000018",
+            "team": "1. FC Heidenheim 1846",
+            "teamSide": "home"
+          }
+        ],
+        "checkedAt": "2026-12-20T16:09:50.636Z",
+        "finalChecked": true
+      },
+      "83756": {
+        "matchId": "83756",
+        "home": "Hannover 96",
+        "away": "1. FC Kaiserslautern",
+        "round": 16,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/hannover-96-vs-1-fc-kaiserslautern/liveticker/",
+        "cards": [
+          {
+            "minute": "85′",
+            "type": "yellow",
+            "player": "Stefán Teitur Thórdarson",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "59′",
+            "type": "yellow",
+            "player": "Max Lieberknecht",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "58′",
+            "type": "yellow",
+            "player": "Noah Engelbreth",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "37′",
+            "type": "yellow",
+            "player": "Waniss Taïbi",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "77′",
+            "in": "Marlon Ritter",
+            "out": "Fabian Kunze",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "77′",
+            "in": "Ivan Prtajin",
+            "out": "Maxwell Gyamfi",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "76′",
+            "in": "Emir Sahiti",
+            "out": "Mustapha Bundu",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "72′",
+            "in": "Ime Okon",
+            "out": "Marcel Hartel",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "71′",
+            "in": "Bastian Allgeier",
+            "out": "Virgil Ghiță",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "68′",
+            "in": "Ibrahim Kanaté",
+            "out": "Erencan Yardımcı",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "68′",
+            "in": "Miloš Luković",
+            "out": "Semih Şahin",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          },
+          {
+            "minute": "65′",
+            "in": "Husseyn Chakroun",
+            "out": "Waniss Taïbi",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "in": "Benedikt Pichler",
+            "out": "Noah Engelbreth",
+            "crestId": "000001",
+            "team": "Hannover 96",
+            "teamSide": "home"
+          },
+          {
+            "minute": "45+13′",
+            "in": "Yannick Onohiol",
+            "out": "Julian Krahl",
+            "crestId": "00000I",
+            "team": "1. FC Kaiserslautern",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-20T16:09:51.739Z",
+        "finalChecked": true
+      },
+      "83757": {
+        "matchId": "83757",
+        "home": "SV Darmstadt 98",
+        "away": "SpVgg Greuther Fürth",
+        "round": 16,
+        "url": "https://www.bundesliga.com/de/2bundesliga/spieltag/2026-2027/16/sv-darmstadt-98-vs-spvgg-greuther-fuerth/liveticker/",
+        "cards": [
+          {
+            "minute": "81′",
+            "type": "yellow",
+            "player": "Carlo Sickinger",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "52′",
+            "type": "yellow",
+            "player": "Aaron Keller",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
+            "minute": "34′",
+            "type": "yellow",
+            "player": "Milan Smit",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "26′",
+            "type": "yellow",
+            "player": "Faton Ademi",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          }
+        ],
+        "subs": [
+          {
+            "minute": "89′",
+            "in": "Hiroki Akiyama",
+            "out": "Marco Richter",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "in": "Florian Kleinhansl",
+            "out": "Noah Weißhaupt",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "75′",
+            "in": "Ho-jae Lee",
+            "out": "Lars Kehl",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "72′",
+            "in": "Jakob Krautkrämer",
+            "out": "Jannik Dehm",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
+            "minute": "65′",
+            "in": "Christopher Lannert",
+            "out": "Matthias Bader",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "65′",
+            "in": "Carlo Sickinger",
+            "out": "Merveille Papela",
+            "crestId": "000016",
+            "team": "SV Darmstadt 98",
+            "teamSide": "home"
+          },
+          {
+            "minute": "58′",
+            "in": "Benjamin Zank",
+            "out": "Omar Sillah",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+3′",
+            "in": "Lukas Reich",
+            "out": "Krisztián Keresztes",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+3′",
+            "in": "Shinta Appelkamp",
+            "out": "Faton Ademi",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+3′",
+            "in": "Aaron Keller",
+            "out": "Dennis Srbeny",
+            "crestId": "00000W",
+            "team": "SpVgg Greuther Fürth",
+            "teamSide": "away"
+          }
+        ],
+        "checkedAt": "2026-12-20T16:09:53.349Z",
         "finalChecked": true
       },
       "83760": {
