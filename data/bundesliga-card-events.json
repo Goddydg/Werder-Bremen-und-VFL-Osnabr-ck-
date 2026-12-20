@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:05:03.086Z",
+  "updatedAt": "2026-12-20T20:10:13.495Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8170,6 +8170,14 @@
         ],
         "subs": [
           {
+            "minute": "81′",
+            "in": "Isac Lidberg",
+            "out": "Tim Kleindienst",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "away"
+          },
+          {
             "minute": "76′",
             "in": "Luca Vozar",
             "out": "Adrian Gantenbein",
@@ -8226,7 +8234,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-20T20:05:02.969Z"
+        "checkedAt": "2026-12-20T20:10:13.380Z"
       },
       "83281": {
         "matchId": "83281",
