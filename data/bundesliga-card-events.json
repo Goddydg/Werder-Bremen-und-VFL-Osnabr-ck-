@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:33:01.767Z",
+  "updatedAt": "2026-12-20T19:34:05.119Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8163,6 +8163,14 @@
         "subs": [
           {
             "minute": "45+2′",
+            "in": "Hugo Bolin",
+            "out": "Florian Neuhaus",
+            "crestId": "000004",
+            "team": "Borussia Mönchengladbach",
+            "teamSide": "away"
+          },
+          {
+            "minute": "45+2′",
             "in": "Robin Hack",
             "out": "Franck Honorat",
             "crestId": "000004",
@@ -8178,7 +8186,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-20T19:33:01.652Z"
+        "checkedAt": "2026-12-20T19:34:05.006Z"
       },
       "83281": {
         "matchId": "83281",
