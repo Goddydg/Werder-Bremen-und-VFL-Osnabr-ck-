@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:02:19.069Z",
+  "updatedAt": "2026-12-20T18:04:23.839Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8041,6 +8041,14 @@
             "crestId": "00000V",
             "team": "1. FC Union Berlin",
             "teamSide": "home"
+          },
+          {
+            "minute": "74′",
+            "type": "yellow",
+            "player": "Koki Machida",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "away"
           }
         ],
         "subs": [
@@ -8101,7 +8109,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T18:02:18.952Z"
+        "checkedAt": "2026-12-20T18:04:23.725Z"
       },
       "83281": {
         "matchId": "83281",
