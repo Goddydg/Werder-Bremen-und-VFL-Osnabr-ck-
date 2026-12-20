@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:59:52.338Z",
+  "updatedAt": "2026-12-20T20:05:03.086Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8170,6 +8170,14 @@
         ],
         "subs": [
           {
+            "minute": "76′",
+            "in": "Luca Vozar",
+            "out": "Adrian Gantenbein",
+            "crestId": "000009",
+            "team": "FC Schalke 04",
+            "teamSide": "home"
+          },
+          {
             "minute": "70′",
             "in": "Timo Becker",
             "out": "Dejan Ljubičić",
@@ -8218,7 +8226,7 @@
             "teamSide": "away"
           }
         ],
-        "checkedAt": "2026-12-20T19:59:52.224Z"
+        "checkedAt": "2026-12-20T20:05:02.969Z"
       },
       "83281": {
         "matchId": "83281",
