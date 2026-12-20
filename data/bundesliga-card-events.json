@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:08:34.520Z",
+  "updatedAt": "2026-12-20T18:09:37.663Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8053,6 +8053,14 @@
         ],
         "subs": [
           {
+            "minute": "79′",
+            "in": "Tim Skarke",
+            "out": "Woo-yeong Jeong",
+            "crestId": "00000V",
+            "team": "1. FC Union Berlin",
+            "teamSide": "home"
+          },
+          {
             "minute": "78′",
             "in": "Valentin Lässig",
             "out": "Patrick Wimmer",
@@ -8117,7 +8125,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T18:08:34.404Z"
+        "checkedAt": "2026-12-20T18:09:37.547Z"
       },
       "83281": {
         "matchId": "83281",
