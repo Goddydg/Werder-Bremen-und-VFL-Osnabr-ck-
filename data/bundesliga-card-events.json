@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:35:25.680Z",
+  "updatedAt": "2026-12-20T17:37:30.721Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8001,7 +8001,16 @@
         "away": "TSG Hoffenheim",
         "round": 14,
         "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/1-fc-union-berlin-vs-tsg-hoffenheim/liveticker/",
-        "cards": [],
+        "cards": [
+          {
+            "minute": "47′",
+            "type": "yellow",
+            "player": "Bambasé Conté",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "away"
+          }
+        ],
         "subs": [
           {
             "minute": "45+3′",
@@ -8028,7 +8037,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T17:35:25.569Z"
+        "checkedAt": "2026-12-20T17:37:30.608Z"
       },
       "83281": {
         "matchId": "83281",
