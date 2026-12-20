@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:04:23.839Z",
+  "updatedAt": "2026-12-20T18:05:27.102Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -8054,6 +8054,14 @@
         "subs": [
           {
             "minute": "72′",
+            "in": "Andrej Kramarić",
+            "out": "Fisnik Asllani",
+            "crestId": "000002",
+            "team": "TSG Hoffenheim",
+            "teamSide": "away"
+          },
+          {
+            "minute": "72′",
             "in": "Janik Haberer",
             "out": "Christopher Trimmel",
             "crestId": "00000V",
@@ -8064,14 +8072,6 @@
             "minute": "72′",
             "in": "Natnael Abraha",
             "out": "Bambasé Conté",
-            "crestId": "000002",
-            "team": "TSG Hoffenheim",
-            "teamSide": "away"
-          },
-          {
-            "minute": "71′",
-            "in": "Andrej Kramarić",
-            "out": "Fisnik Asllani",
             "crestId": "000002",
             "team": "TSG Hoffenheim",
             "teamSide": "away"
@@ -8109,7 +8109,7 @@
             "teamSide": "home"
           }
         ],
-        "checkedAt": "2026-12-20T18:04:23.725Z"
+        "checkedAt": "2026-12-20T18:05:26.988Z"
       },
       "83281": {
         "matchId": "83281",
