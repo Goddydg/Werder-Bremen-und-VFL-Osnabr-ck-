@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:27:17.711Z",
+  "updatedAt": "2026-12-20T16:28:28.638Z",
   "leagues": {
     "bl1": {
       "83159": {
@@ -7743,7 +7743,7 @@
         "away": "VfB Stuttgart",
         "round": 14,
         "cards": [],
-        "finalAttempts": 2
+        "finalAttempts": 3
       },
       "83277": {
         "matchId": "83277",
